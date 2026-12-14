@@ -1,0 +1,3078 @@
+- key: zou2023object
+  title: 'Object detection in 20 years: A survey'
+  authors: Zhengxia Zou, Keyan Chen, Zhenwei Shi et al.
+  year: 2023
+  venue: Proc. IEEE
+  links:
+    doi: https://doi.org/10.1109/jproc.2023.3238524
+  placements:
+  - - Overview
+    - Related surveys
+  - - Proxy Task
+    - Detection
+  in_paper: true
+- key: fabbrizzi2022survey
+  title: A survey on bias in visual datasets
+  authors: Simone Fabbrizzi, Symeon Papadopoulos, Eirini Ntoutsi et al.
+  year: 2022
+  venue: Comput. Vis. Image Understand.
+  links:
+    doi: https://doi.org/10.1016/j.cviu.2022.103552
+  placements:
+  - - Overview
+    - Related surveys
+  in_paper: true
+- key: zhao2024review
+  title: A review of convolutional neural networks in computer vision
+  authors: Xia Zhao, Limin Wang, Yufei Zhang et al.
+  year: 2024
+  venue: Artif. Intell. Rev.
+  links:
+    doi: https://doi.org/10.1007/s10462-024-10721-6
+  placements:
+  - - Overview
+    - Related surveys
+  - - Proxy Task
+    - Classification
+  in_paper: true
+- key: janai2020computer
+  title: 'Computer vision for autonomous vehicles: Problems, datasets and state of the art'
+  authors: Joel Janai, Fatma Güney, Aseem Behl et al.
+  year: 2020
+  venue: Found. Trends Comput. Graph. Vis.
+  links:
+    doi: https://doi.org/10.1561/9781680836899
+  placements:
+  - - Overview
+    - Related surveys
+  in_paper: true
+- key: raji2021ai
+  title: AI and the everything in the whole wide world benchmark
+  authors: Inioluwa Deborah Raji, Emily M Bender, Amandalynne Paullada et al.
+  year: 2021
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NeurIPS) Datasets Benchmarks Track
+  links:
+    arxiv: https://arxiv.org/abs/2111.15366
+  placements:
+  - - Overview
+    - Related surveys
+  - - Overview
+    - General
+  in_paper: true
+- key: chang2024survey
+  title: A Survey on Evaluation of Large Language Models
+  authors: Yupeng Chang, Xu Wang, Jindong Wang et al.
+  year: 2024
+  venue: ACM Trans. Intell. Syst. Technol.
+  links: {}
+  placements:
+  - - Overview
+    - Related surveys
+  - - Overview
+    - General
+  in_paper: true
+- key: priem2022openalex
+  title: 'OpenAlex: A Fully-Open Index of Scholarly Works, Authors, Venues, Institutions, and Concepts'
+  authors: Jason Priem, Heather Piwowar and Richard Orr
+  year: 2022
+  venue: arXiv
+  links:
+    arxiv: https://arxiv.org/abs/2205.01833
+  placements:
+  - - Overview
+    - General
+  in_paper: true
+- key: lecun1998gradient
+  title: Gradient-based learning applied to document recognition
+  authors: Yann LeCun, Léon Bottou, Yoshua Bengio et al.
+  year: 1998
+  venue: Proc. IEEE
+  links:
+    doi: https://doi.org/10.1109/5.726791
+  placements:
+  - - Overview
+    - General
+  - - Data Environment
+    - Dynamic-vision datasets
+  - - Evaluated Algorithm
+    - Classification
+  in_paper: true
+- key: krizhevsky2009learning
+  title: Learning multiple layers of features from tiny images
+  authors: Alex Krizhevsky
+  year: 2009
+  venue: University of Toronto
+  links:
+    url: https://www.cs.toronto.edu/~kriz/learning-features-2009-TR.pdf
+  placements:
+  - - Overview
+    - General
+  - - Data Environment
+    - Dynamic-vision datasets
+  in_paper: true
+- key: fei2004learning
+  title: 'Learning generative visual models from few training examples: An incremental Bayesian approach tested on 101 object
+    categories'
+  authors: Li Fei-Fei, Rob Fergus and Pietro Perona
+  year: 2004
+  venue: Proc. IEEE Conf. Comput. Vis. Pattern Recognit. Workshops (CVPRW)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2004.383
+  placements:
+  - - Overview
+    - General
+  - - Data Environment
+    - Dynamic-vision datasets
+  in_paper: true
+- key: griffin2007caltech
+  title: Caltech-256 object category dataset
+  authors: Gregory Griffin, Alex Holub and Pietro Perona
+  year: 2007
+  venue: California Institute of Technology
+  links:
+    url: https://resolver.caltech.edu/CaltechAUTHORS:CNS-TR-2007-001
+  placements:
+  - - Overview
+    - General
+  - - Data Environment
+    - Dynamic-vision datasets
+  in_paper: true
+- key: ImageNet
+  title: 'ImageNet: A large-scale hierarchical image database'
+  authors: Jia Deng, Wei Dong, Richard Socher et al.
+  year: 2009
+  venue: Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2009.5206848
+  placements:
+  - - Overview
+    - General
+  - - Visual Capability
+    - Capability dimensions
+  - - Data Environment
+    - Large-scale datasets
+  in_paper: true
+- key: ImageNet-VID
+  title: ImageNet large scale visual recognition challenge
+  authors: Olga Russakovsky, Jia Deng, Hao Su et al.
+  year: 2015
+  venue: Int. J. Comput. Vis.
+  links:
+    doi: https://doi.org/10.1007/s11263-015-0816-y
+  placements:
+  - - Overview
+    - General
+  - - Proxy Task
+    - Detection
+  - - Data Environment
+    - Challenges and competitions
+  - - Data Environment
+    - Large-scale datasets
+  in_paper: true
+- key: hendrycks2019benchmarking
+  title: Benchmarking Neural Network Robustness to Common Corruptions and Perturbations
+  authors: Dan Hendrycks and Thomas Dietterich
+  year: 2019
+  venue: Proc. Int. Conf. Learn. Represent. (ICLR)
+  links:
+    arxiv: https://arxiv.org/abs/1903.12261
+  placements:
+  - - Overview
+    - General
+  - - Visual Capability
+    - Capability dimensions
+  - - Evaluation System
+    - Pitfalls
+  - - Evaluated Algorithm
+    - Classification
+  in_paper: true
+- key: liu2024visual
+  title: Visual instruction tuning
+  authors: Haotian Liu, Chunyuan Li, Qingyang Wu et al.
+  year: 2023
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)
+  links:
+    doi: https://doi.org/10.52202/075280-1516
+  placements:
+  - - Overview
+    - General
+  - - Evaluation System
+    - Large models
+  - - Evaluated Algorithm
+    - Large models
+  in_paper: true
+- key: POPE
+  title: Evaluating object hallucination in large vision-language models
+  authors: Yifan Li, Yifan Du, Kun Zhou et al.
+  year: 2023
+  venue: Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP)
+  links:
+    doi: https://doi.org/10.18653/v1/2023.emnlp-main.20
+  placements:
+  - - Overview
+    - General
+  - - Visual Capability
+    - Capability dimensions
+  - - Evaluation System
+    - Large models
+  - - Evaluation System
+    - Pitfalls
+  in_paper: true
+- key: gunjal2024detecting
+  title: Detecting and preventing hallucinations in large vision language models
+  authors: Anisha Gunjal, Jihan Yin and Erhan Bas
+  year: 2024
+  venue: Proc. AAAI Conf. Artif. Intell. (AAAI)
+  links:
+    doi: https://doi.org/10.1609/aaai.v38i16.29771
+  placements:
+  - - Overview
+    - General
+  - - Evaluation System
+    - Large models
+  in_paper: true
+- key: GlobalTrack
+  title: 'GlobalTrack: A simple and strong baseline for long-term tracking'
+  authors: Lianghua Huang, Xin Zhao and Kaiqi Huang
+  year: 2020
+  venue: Proc. AAAI Conf. Artif. Intell. (AAAI)
+  links:
+    doi: https://doi.org/10.1609/aaai.v34i07.6758
+  placements:
+  - - Overview
+    - General
+  - - Evaluated Algorithm
+    - Tracking
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: lin2025tracking
+  title: 'Tracking meets LoRA: Faster training, larger model, stronger performance'
+  authors: Liting Lin, Heng Fan, Zhipeng Zhang et al.
+  year: 2024
+  venue: Proc. Eur. Conf. Comput. Vis. (ECCV)
+  links:
+    doi: https://doi.org/10.1007/978-3-031-73232-4_17
+  placements:
+  - - Overview
+    - General
+  in_paper: true
+- key: felleman1991distributed
+  title: Distributed hierarchical processing in the primate cerebral cortex
+  authors: Daniel J Felleman and David C Van Essen
+  year: 1991
+  venue: Cereb. Cortex
+  links:
+    doi: https://doi.org/10.1093/cercor/1.1.1
+  placements:
+  - - Visual Capability
+    - Biological vision
+  in_paper: true
+- key: koch2006much
+  title: How much the eye tells the brain
+  authors: Kristin Koch, Judith McLean, Ronen Segev et al.
+  year: 2006
+  venue: Curr. Biol.
+  links:
+    doi: https://doi.org/10.1016/j.cub.2006.05.056
+  placements:
+  - - Visual Capability
+    - Biological vision
+  in_paper: true
+- key: zhaoping2014understanding
+  title: 'Understanding Vision: Theory, Models, and Data'
+  authors: Li Zhaoping
+  year: 2014
+  venue: Oxford University Press
+  links:
+    doi: https://doi.org/10.1093/acprof:oso/9780199564668.001.0001
+  placements:
+  - - Visual Capability
+    - Biological vision
+  in_paper: true
+- key: marr1982computational
+  title: 'Vision: A Computational Investigation into the Human Representation and Processing of Visual Information'
+  authors: David Marr
+  year: 1982
+  venue: W. H. Freeman
+  links:
+    doi: https://doi.org/10.7551/mitpress/9780262514620.001.0001
+  placements:
+  - - Visual Capability
+    - Cognitive theories
+  - - Proxy Task
+    - Classification
+  in_paper: true
+- key: treisman1980feature
+  title: A feature-integration theory of attention
+  authors: Anne M Treisman and Garry Gelade
+  year: 1980
+  venue: Cogn. Psychol.
+  links:
+    doi: https://doi.org/10.1016/0010-0285(80)90005-5
+  placements:
+  - - Visual Capability
+    - Cognitive theories
+  in_paper: true
+- key: liao2012partial
+  title: 'Partial face recognition: Alignment-free approach'
+  authors: Shengcai Liao, Anil K Jain and Stan Z Li
+  year: 2013
+  venue: IEEE Trans. Pattern Anal. Mach. Intell.
+  links:
+    doi: https://doi.org/10.1109/tpami.2012.191
+  placements:
+  - - Visual Capability
+    - Cognitive theories
+  in_paper: true
+- key: wertheimer1938laws
+  title: Laws of organization in perceptual forms
+  authors: Max Wertheimer
+  year: 1938
+  venue: A Source Book of Gestalt Psychology
+  links:
+    doi: https://doi.org/10.1037/11496-005
+  placements:
+  - - Visual Capability
+    - Cognitive theories
+  in_paper: true
+- key: chen1982topological
+  title: Topological structure in visual perception
+  authors: Lin Chen
+  year: 1982
+  venue: Science
+  links:
+    doi: https://doi.org/10.1126/science.7134969
+  placements:
+  - - Visual Capability
+    - Cognitive theories
+  in_paper: true
+- key: geirhos2020shortcut
+  title: Shortcut learning in deep neural networks
+  authors: Robert Geirhos, Jörn-Henrik Jacobsen, Claudio Michaelis et al.
+  year: 2020
+  venue: Nat. Mach. Intell.
+  links:
+    doi: https://doi.org/10.1038/s42256-020-00257-z
+  placements:
+  - - Visual Capability
+    - Cognitive theories
+  - - Evaluation System
+    - Pitfalls
+  in_paper: true
+- key: born2005structure
+  title: Structure and function of visual area MT
+  authors: Richard T Born and David C Bradley
+  year: 2005
+  venue: Annu. Rev. Neurosci.
+  links:
+    doi: https://doi.org/10.1146/annurev.neuro.26.041002.131052
+  placements:
+  - - Visual Capability
+    - Cognitive theories
+  in_paper: true
+- key: scholl1999tracking
+  title: 'Tracking Multiple Items through Occlusion: Clues to Visual Objecthood'
+  authors: Brian J. Scholl and Zenon W. Pylyshyn
+  year: 1999
+  venue: Cogn. Psychol.
+  links:
+    doi: https://doi.org/10.1006/cogp.1998.0698
+  placements:
+  - - Visual Capability
+    - Cognitive theories
+  in_paper: true
+- key: gibson2014ecological
+  title: 'The Ecological Approach to Visual Perception: Classic Edition'
+  authors: James J Gibson
+  year: 2014
+  venue: Psychology Press
+  links:
+    doi: https://doi.org/10.4324/9781315740218
+  placements:
+  - - Visual Capability
+    - Cognitive theories
+  - - Proxy Task
+    - Task challenges
+  in_paper: true
+- key: oquab2024dinov2
+  title: 'DINOv2: Learning Robust Visual Features without Supervision'
+  authors: Maxime Oquab, Timothée Darcet, Théo Moutakanni et al.
+  year: 2024
+  venue: Trans. Mach. Learn. Res.
+  links:
+    arxiv: https://arxiv.org/abs/2304.07193
+  placements:
+  - - Visual Capability
+    - Evaluation requirements
+  - - Evaluated Algorithm
+    - Classification
+  in_paper: true
+- key: cheng2021boundary
+  title: 'Boundary IoU: Improving Object-Centric Image Segmentation Evaluation'
+  authors: Bowen Cheng, Ross Girshick, Piotr Dollár et al.
+  year: 2021
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr46437.2021.01508
+  placements:
+  - - Visual Capability
+    - Evaluation requirements
+  - - Proxy Task
+    - Segmentation
+  - - Evaluation System
+    - Pitfalls
+  in_paper: true
+- key: lindsay2021convolutional
+  title: 'Convolutional neural networks as a model of the visual system: Past, present, and future'
+  authors: Grace W Lindsay
+  year: 2021
+  venue: J. Cogn. Neurosci.
+  links:
+    doi: https://doi.org/10.1162/jocn_a_01544
+  placements:
+  - - Visual Capability
+    - Evaluation requirements
+  in_paper: true
+- key: schrimpf2020integrative
+  title: Integrative Benchmarking to Advance Neurally Mechanistic Models of Human Intelligence
+  authors: Martin Schrimpf, Jonas Kubilius, Michael J. Lee et al.
+  year: 2020
+  venue: Neuron
+  links:
+    doi: https://doi.org/10.1016/j.neuron.2020.07.040
+  placements:
+  - - Visual Capability
+    - Evaluation requirements
+  in_paper: true
+- key: VOTS2025
+  title: The Third Visual Object Tracking Segmentation VOTS2025 Challenge Results
+  authors: Matej Kristan, Jiří Matas, Pavel Tokmakov et al.
+  year: 2025
+  venue: Proc. IEEE/CVF Int. Conf. Comput. Vis. Workshops (ICCVW)
+  links:
+    url: https://openaccess.thecvf.com/content/ICCV2025W/VOTS2025/html/Kristan_The_Third_Visual_Object_Tracking_Segmentation_VOTS2025_Challenge_Results_ICCVW_2025_paper.html
+  placements:
+  - - Visual Capability
+    - Evaluation requirements
+  - - Data Environment
+    - Challenges and competitions
+  in_paper: true
+- key: dehghani2022efficiency
+  title: The Efficiency Misnomer
+  authors: Mostafa Dehghani, Anurag Arnab, Lucas Beyer et al.
+  year: 2022
+  venue: Proc. Int. Conf. Learn. Represent. (ICLR)
+  links:
+    arxiv: https://arxiv.org/abs/2110.12894
+  placements:
+  - - Visual Capability
+    - Evaluation requirements
+  - - Evaluation System
+    - Pitfalls
+  in_paper: true
+- key: sun2022dancetrack
+  title: 'DanceTrack: Multi-Object Tracking in Uniform Appearance and Diverse Motion'
+  authors: Peize Sun, Jinkun Cao, Yi Jiang et al.
+  year: 2022
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr52688.2022.02032
+  placements:
+  - - Visual Capability
+    - Evaluation requirements
+  - - Data Environment
+    - Dynamic-vision datasets
+  - - Data Environment
+    - Large-scale datasets
+  in_paper: true
+- key: BioDrone
+  title: 'BioDrone: A Bionic Drone-Based Single Object Tracking Benchmark for Robust Vision'
+  authors: Xin Zhao, Shiyu Hu, Yipei Wang et al.
+  year: 2024
+  venue: Int. J. Comput. Vis.
+  links:
+    doi: https://doi.org/10.1007/s11263-023-01937-0
+  placements:
+  - - Visual Capability
+    - Evaluation requirements
+  - - Visual Capability
+    - Capability dimensions
+  - - Proxy Task
+    - Segmentation
+  - - Proxy Task
+    - Task challenges
+  - - Data Environment
+    - Dynamic-vision datasets
+  - - Data Environment
+    - Specialized scenarios
+  in_paper: true
+- key: OxUvA
+  title: 'Long-term tracking in the wild: A benchmark'
+  authors: Jack Valmadre, Luca Bertinetto, Joao F Henriques et al.
+  year: 2018
+  venue: Proc. Eur. Conf. Comput. Vis. (ECCV)
+  links:
+    doi: https://doi.org/10.1007/978-3-030-01219-9_41
+  placements:
+  - - Visual Capability
+    - Evaluation requirements
+  - - Visual Capability
+    - Capability dimensions
+  - - Data Environment
+    - Dynamic-vision datasets
+  - - Data Environment
+    - Large-scale datasets
+  - - Evaluated Algorithm
+    - Tracking
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: Evaluation-2020TC
+  title: Performance evaluation methodology for long-term single-object tracking
+  authors: Alan Lukežič, Luka Čehovin Zajc, Tomáš Vojíř et al.
+  year: 2021
+  venue: IEEE Trans. Cybern.
+  links:
+    doi: https://doi.org/10.1109/tcyb.2020.2980618
+  placements:
+  - - Visual Capability
+    - Evaluation requirements
+  - - Visual Capability
+    - Capability dimensions
+  - - Proxy Task
+    - Tracking
+  - - Evaluated Algorithm
+    - Tracking
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: NUS-PRO
+  title: 'NUS-PRO: A new visual tracking challenge'
+  authors: Annan Li, Min Lin, Yi Wu et al.
+  year: 2016
+  venue: IEEE Trans. Pattern Anal. Mach. Intell.
+  links:
+    doi: https://doi.org/10.1109/tpami.2015.2417577
+  placements:
+  - - Visual Capability
+    - Evaluation requirements
+  - - Proxy Task
+    - Task challenges
+  - - Data Environment
+    - Dynamic-vision datasets
+  - - Data Environment
+    - Specialized scenarios
+  in_paper: true
+- key: GIT
+  title: 'Global instance tracking: Locating target more like humans'
+  authors: Shiyu Hu, Xin Zhao, Lianghua Huang et al.
+  year: 2023
+  venue: IEEE Trans. Pattern Anal. Mach. Intell.
+  links:
+    doi: https://doi.org/10.1109/tpami.2022.3153312
+  placements:
+  - - Visual Capability
+    - Evaluation requirements
+  - - Visual Capability
+    - Capability dimensions
+  - - Proxy Task
+    - Segmentation
+  - - Proxy Task
+    - Tracking
+  - - Data Environment
+    - Dynamic-vision datasets
+  - - Data Environment
+    - Small-scale datasets
+  - - Data Environment
+    - Large-scale datasets
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: hendrycks2021many
+  title: 'The Many Faces of Robustness: A Critical Analysis of Out-of-Distribution Generalization'
+  authors: Dan Hendrycks, Steven Basart, Norman Mu et al.
+  year: 2021
+  venue: Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)
+  links:
+    doi: https://doi.org/10.1109/iccv48922.2021.00823
+  placements:
+  - - Visual Capability
+    - Evaluation requirements
+  - - Evaluation System
+    - Pitfalls
+  in_paper: true
+- key: wang2019learning
+  title: Learning Robust Global Representations by Penalizing Local Predictive Power
+  authors: Haohan Wang, Songwei Ge, Zachary Lipton et al.
+  year: 2019
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)
+  links:
+    arxiv: https://arxiv.org/abs/1905.13549
+  placements:
+  - - Visual Capability
+    - Evaluation requirements
+  - - Evaluation System
+    - Pitfalls
+  in_paper: true
+- key: thrush2022winoground
+  title: 'Winoground: Probing Vision and Language Models for Visio-Linguistic Compositionality'
+  authors: Tristan Thrush, Ryan Jiang, Max Bartolo et al.
+  year: 2022
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr52688.2022.00517
+  placements:
+  - - Visual Capability
+    - Evaluation requirements
+  - - Visual Capability
+    - Capability dimensions
+  - - Evaluation System
+    - Large models
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: yuksekgonul2023aro
+  title: When and Why Vision-Language Models Behave like Bags-of-Words, and What to Do About It?
+  authors: Mert Yuksekgonul, Federico Bianchi, Pratyusha Kalluri et al.
+  year: 2023
+  venue: Proc. Int. Conf. Learn. Represent. (ICLR)
+  links:
+    arxiv: https://arxiv.org/abs/2210.01936
+  placements:
+  - - Visual Capability
+    - Evaluation requirements
+  - - Evaluation System
+    - Large models
+  - - Evaluation System
+    - Emerging evaluation settings
+  in_paper: true
+- key: VL-Checklist
+  title: An Explainable Toolbox for Evaluating Pre-trained Vision-Language Models
+  authors: Tiancheng Zhao, Tianqi Zhang, Mingwei Zhu et al.
+  year: 2022
+  venue: 'Proc. Conf. Empirical Methods Natural Lang. Process.: Syst. Demonstrations (EMNLP)'
+  links:
+    doi: https://doi.org/10.18653/v1/2022.emnlp-demos.4
+    arxiv: https://arxiv.org/abs/2207.00221
+  placements:
+  - - Visual Capability
+    - Evaluation requirements
+  - - Visual Capability
+    - Capability dimensions
+  - - Evaluation System
+    - Large models
+  in_paper: true
+- key: everingham2015pascal
+  title: 'The PASCAL visual object classes challenge: A retrospective'
+  authors: Mark Everingham, SM Ali Eslami, Luc Van Gool et al.
+  year: 2015
+  venue: Int. J. Comput. Vis.
+  links:
+    doi: https://doi.org/10.1007/s11263-014-0733-5
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Data Environment
+    - Challenges and competitions
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: lin2014microsoft
+  title: 'Microsoft COCO: Common objects in context'
+  authors: Tsung-Yi Lin, Michael Maire, Serge Belongie et al.
+  year: 2014
+  venue: Proc. Eur. Conf. Comput. Vis. (ECCV)
+  links:
+    doi: https://doi.org/10.1007/978-3-319-10602-1_48
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Proxy Task
+    - General
+  - - Proxy Task
+    - Segmentation
+  - - Proxy Task
+    - Capability dimensions
+  - - Data Environment
+    - Small-scale datasets
+  - - Data Environment
+    - Large-scale datasets
+  - - Evaluation System
+    - Detection
+  - - Evaluation System
+    - Pitfalls
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: gupta2019lvis
+  title: 'LVIS: A dataset for large vocabulary instance segmentation'
+  authors: Agrim Gupta, Piotr Dollár and Ross Girshick
+  year: 2019
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2019.00550
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Proxy Task
+    - General
+  - - Data Environment
+    - Large-scale datasets
+  - - Data Environment
+    - What each stage held fixed
+  - - Evaluation System
+    - Emerging evaluation settings
+  - - Evaluated Algorithm
+    - Detection
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: geirhos2021partial
+  title: Partial success in closing the gap between human and machine vision
+  authors: Robert Geirhos, Kantharaju Narayanappa, Benjamin Mitzkus et al.
+  year: 2021
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)
+  links:
+    arxiv: https://arxiv.org/abs/2106.07411
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: recht2019imagenet
+  title: Do ImageNet Classifiers Generalize to ImageNet?
+  authors: Benjamin Recht, Rebecca Roelofs, Ludwig Schmidt et al.
+  year: 2019
+  venue: Proc. Int. Conf. Mach. Learn. (ICML)
+  links:
+    arxiv: https://arxiv.org/abs/1902.10811
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Evaluation System
+    - Pitfalls
+  in_paper: true
+- key: krishna2017visual
+  title: 'Visual Genome: Connecting language and vision using crowdsourced dense image annotations'
+  authors: Ranjay Krishna, Yuke Zhu, Oliver Groth et al.
+  year: 2017
+  venue: Int. J. Comput. Vis.
+  links:
+    doi: https://doi.org/10.1007/s11263-016-0981-7
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Data Environment
+    - Small-scale datasets
+  - - Data Environment
+    - Large-model data
+  in_paper: true
+- key: MMBench
+  title: 'MMBench: Is your multi-modal model an all-around player?'
+  authors: Yuan Liu, Haodong Duan, Yuanhan Zhang et al.
+  year: 2024
+  venue: Proc. Eur. Conf. Comput. Vis. (ECCV)
+  links:
+    doi: https://doi.org/10.1007/978-3-031-72658-3_13
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Evaluation System
+    - Large models
+  - - Evaluation System
+    - Pitfalls
+  in_paper: true
+- key: li2024seed
+  title: 'SEED-Bench: Benchmarking Multimodal Large Language Models'
+  authors: Bohao Li, Yuying Ge, Yixiao Ge et al.
+  year: 2024
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr52733.2024.01263
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Evaluation System
+    - Large models
+  in_paper: true
+- key: yue2024mmmu
+  title: 'MMMU: A massive multi-discipline multimodal understanding and reasoning benchmark for expert AGI'
+  authors: Xiang Yue, Yuansheng Ni, Kai Zhang et al.
+  year: 2024
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr52733.2024.00913
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Evaluation System
+    - Large models
+  in_paper: true
+- key: chen2024right
+  title: Are We on the Right Way for Evaluating Large Vision-Language Models?
+  authors: Lin Chen, Jinsong Li, Xiaoyi Dong et al.
+  year: 2024
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)
+  links:
+    doi: https://doi.org/10.52202/079017-0850
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Evaluation System
+    - Large models
+  - - Evaluation System
+    - Pitfalls
+  in_paper: true
+- key: OTB2015
+  title: Object Tracking Benchmark
+  authors: Yi Wu, Jongwoo Lim and Ming-Hsuan Yang
+  year: 2015
+  venue: IEEE Trans. Pattern Anal. Mach. Intell.
+  links:
+    doi: https://doi.org/10.1109/tpami.2014.2388226
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Proxy Task
+    - Segmentation
+  - - Data Environment
+    - Dynamic-vision datasets
+  - - Evaluation System
+    - Tracking
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: VOT2022
+  title: The tenth visual object tracking VOT2022 challenge results
+  authors: Matej Kristan, Aleš Leonardis, Jiří Matas et al.
+  year: 2022
+  venue: Proc. Eur. Conf. Comput. Vis. Workshops (ECCVW)
+  links:
+    doi: https://doi.org/10.1007/978-3-031-25085-9_25
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Data Environment
+    - Small-scale datasets
+  - - Data Environment
+    - Challenges and competitions
+  in_paper: true
+- key: VOT2023
+  title: The first visual object tracking segmentation VOTS2023 challenge results
+  authors: Matej Kristan, Jiří Matas, Martin Danelljan et al.
+  year: 2023
+  venue: Proc. IEEE/CVF Int. Conf. Comput. Vis. Workshops (ICCVW)
+  links:
+    url: https://openaccess.thecvf.com/content/ICCV2023W/VOTS/html/Kristan_The_First_Visual_Object_Tracking_Segmentation_VOTS2023_Challenge_Results_ICCVW_2023_paper.html
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Data Environment
+    - Challenges and competitions
+  in_paper: true
+- key: GOT-10k
+  title: 'GOT-10k: A large high-diversity benchmark for generic object tracking in the wild'
+  authors: Lianghua Huang, Xin Zhao and Kaiqi Huang
+  year: 2021
+  venue: IEEE Trans. Pattern Anal. Mach. Intell.
+  links:
+    doi: https://doi.org/10.1109/tpami.2019.2957464
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Proxy Task
+    - Tracking
+  - - Proxy Task
+    - Task challenges
+  - - Data Environment
+    - Dynamic-vision datasets
+  - - Data Environment
+    - Large-scale datasets
+  - - Evaluation System
+    - Tracking
+  - - Evaluation System
+    - Emerging evaluation settings
+  - - Evaluation System
+    - Pitfalls
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: LaSOT
+  title: 'LaSOT: A High-Quality Benchmark for Large-Scale Single Object Tracking'
+  authors: Heng Fan, Liting Lin, Fan Yang et al.
+  year: 2019
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2019.00552
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Proxy Task
+    - General
+  - - Proxy Task
+    - Segmentation
+  - - Data Environment
+    - Dynamic-vision datasets
+  - - Data Environment
+    - Large-scale datasets
+  - - Evaluation System
+    - Tracking
+  - - Evaluated Algorithm
+    - Tracking
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: fu2025videomme
+  title: 'Video-MME: The First-Ever Comprehensive Evaluation Benchmark of Multi-modal LLMs in Video Analysis'
+  authors: Chaoyou Fu, Yuhan Dai, Yongdong Luo et al.
+  year: 2025
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr52734.2025.02245
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Evaluation System
+    - Large models
+  in_paper: true
+- key: gupta2022grit
+  title: 'GRIT: General robust image task benchmark'
+  authors: Tanmay Gupta, Ryan Marten, Aniruddha Kembhavi et al.
+  year: 2022
+  venue: arXiv
+  links:
+    arxiv: https://arxiv.org/abs/2204.13653
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Data Environment
+    - Large-model data
+  in_paper: true
+- key: Unicorn
+  title: Towards grand unification of object tracking
+  authors: Bin Yan, Yi Jiang, Peize Sun et al.
+  year: 2022
+  venue: Proc. Eur. Conf. Comput. Vis. (ECCV)
+  links:
+    doi: https://doi.org/10.1007/978-3-031-19803-8_43
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Evaluated Algorithm
+    - Large models
+  in_paper: true
+- key: uninext
+  title: Universal instance perception as object discovery and retrieval
+  authors: Bin Yan, Yi Jiang, Jiannan Wu et al.
+  year: 2023
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr52729.2023.01471
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Evaluated Algorithm
+    - Large models
+  in_paper: true
+- key: radford2021learning
+  title: Learning transferable visual models from natural language supervision
+  authors: Alec Radford, Jong Wook Kim, Chris Hallacy et al.
+  year: 2021
+  venue: Proc. Int. Conf. Mach. Learn. (ICML)
+  links:
+    arxiv: https://arxiv.org/abs/2103.00020
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Evaluated Algorithm
+    - Large models
+  in_paper: true
+- key: koh2021wilds
+  title: 'WILDS: A benchmark of in-the-wild distribution shifts'
+  authors: Pang Wei Koh, Shiori Sagawa, Henrik Marklund et al.
+  year: 2021
+  venue: Proc. Int. Conf. Mach. Learn. (ICML)
+  links:
+    arxiv: https://arxiv.org/abs/2012.07421
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Evaluation System
+    - Pitfalls
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: yu2020bdd100k
+  title: 'BDD100K: A diverse driving dataset for heterogeneous multitask learning'
+  authors: Fisher Yu, Haofeng Chen, Xin Wang et al.
+  year: 2020
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr42600.2020.00271
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Data Environment
+    - Dynamic-vision datasets
+  - - Data Environment
+    - Specialized scenarios
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: UAV123
+  title: A benchmark and simulator for UAV tracking
+  authors: Matthias Mueller, Neil Smith and Bernard Ghanem
+  year: 2016
+  venue: Proc. Eur. Conf. Comput. Vis. (ECCV)
+  links:
+    doi: https://doi.org/10.1007/978-3-319-46448-0_27
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Proxy Task
+    - Task challenges
+  - - Data Environment
+    - Dynamic-vision datasets
+  - - Data Environment
+    - Specialized scenarios
+  in_paper: true
+- key: TOTB
+  title: Transparent object tracking benchmark
+  authors: Heng Fan, Halady Akhilesha Miththanthaya, Harshit et al.
+  year: 2021
+  venue: Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)
+  links:
+    doi: https://doi.org/10.1109/iccv48922.2021.01056
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Proxy Task
+    - Task challenges
+  - - Data Environment
+    - Dynamic-vision datasets
+  - - Data Environment
+    - Small-scale datasets
+  - - Data Environment
+    - Specialized scenarios
+  in_paper: true
+- key: shridhar2020alfred
+  title: 'ALFRED: A benchmark for interpreting grounded instructions for everyday tasks'
+  authors: Mohit Shridhar, Jesse Thomason, Daniel Gordon et al.
+  year: 2020
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr42600.2020.01075
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Evaluation System
+    - Large models
+  - - Evaluation System
+    - Emerging evaluation settings
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: savva2019habitat
+  title: 'Habitat: A platform for embodied AI research'
+  authors: Manolis Savva, Abhishek Kadian, Oleksandr Maksymets et al.
+  year: 2019
+  venue: Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)
+  links:
+    doi: https://doi.org/10.1109/iccv.2019.00943
+  placements:
+  - - Visual Capability
+    - Capability dimensions
+  - - Evaluation System
+    - Large models
+  - - Evaluation System
+    - Emerging evaluation settings
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: kirillov2019panoptic
+  title: Panoptic segmentation
+  authors: Alexander Kirillov, Kaiming He, Ross Girshick et al.
+  year: 2019
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2019.00963
+  placements:
+  - - Proxy Task
+    - General
+  - - Proxy Task
+    - Segmentation
+  - - Evaluation System
+    - Segmentation
+  - - Evaluation System
+    - Pitfalls
+  - - Evaluated Algorithm
+    - Segmentation
+  in_paper: true
+- key: dendorfer2021motchallenge
+  title: 'MOTChallenge: A benchmark for single-camera multiple target tracking'
+  authors: Patrick Dendorfer, Aljoša Ošep, Anton Milan et al.
+  year: 2021
+  venue: Int. J. Comput. Vis.
+  links:
+    doi: https://doi.org/10.1007/s11263-020-01393-0
+  placements:
+  - - Proxy Task
+    - General
+  in_paper: true
+- key: SiamRPN
+  title: High performance visual tracking with Siamese region proposal network
+  authors: Bo Li, Junjie Yan, Wei Wu et al.
+  year: 2018
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2018.00935
+  placements:
+  - - Proxy Task
+    - Detection
+  - - Proxy Task
+    - Task challenges
+  - - Evaluated Algorithm
+    - Tracking
+  in_paper: true
+- key: zheng2022towards
+  title: Towards open-set object detection and discovery
+  authors: Jiyang Zheng, Weihao Li, Jie Hong et al.
+  year: 2022
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. Workshops (CVPRW)
+  links:
+    doi: https://doi.org/10.1109/cvprw56347.2022.00441
+  placements:
+  - - Proxy Task
+    - Detection
+  - - Evaluation System
+    - Emerging evaluation settings
+  in_paper: true
+- key: joseph2021towards
+  title: Towards open world object detection
+  authors: KJ Joseph, Salman Khan, Fahad Shahbaz Khan et al.
+  year: 2021
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr46437.2021.00577
+  placements:
+  - - Proxy Task
+    - Detection
+  - - Evaluation System
+    - Emerging evaluation settings
+  in_paper: true
+- key: liu2023grounding
+  title: 'Grounding DINO: Marrying DINO with grounded pre-training for open-set object detection'
+  authors: Shilong Liu, Zhaoyang Zeng, Tianhe Ren et al.
+  year: 2024
+  venue: Proc. Eur. Conf. Comput. Vis. (ECCV)
+  links:
+    doi: https://doi.org/10.1007/978-3-031-72970-6_3
+  placements:
+  - - Proxy Task
+    - Detection
+  - - Evaluation System
+    - Emerging evaluation settings
+  - - Evaluated Algorithm
+    - Detection
+  - - Evaluated Algorithm
+    - Large models
+  in_paper: true
+- key: long2015fully
+  title: Fully convolutional networks for semantic segmentation
+  authors: Jonathan Long, Evan Shelhamer and Trevor Darrell
+  year: 2015
+  venue: Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2015.7298965
+  placements:
+  - - Proxy Task
+    - Segmentation
+  - - Evaluated Algorithm
+    - Segmentation
+  in_paper: true
+- key: chen2017deeplab
+  title: 'DeepLab: Semantic image segmentation with deep convolutional nets, atrous convolution, and fully connected CRFs'
+  authors: Liang-Chieh Chen, George Papandreou, Iasonas Kokkinos et al.
+  year: 2018
+  venue: IEEE Trans. Pattern Anal. Mach. Intell.
+  links:
+    doi: https://doi.org/10.1109/tpami.2017.2699184
+  placements:
+  - - Proxy Task
+    - Segmentation
+  - - Evaluated Algorithm
+    - Segmentation
+  in_paper: true
+- key: ronneberger2015u
+  title: 'U-Net: Convolutional networks for biomedical image segmentation'
+  authors: Olaf Ronneberger, Philipp Fischer and Thomas Brox
+  year: 2015
+  venue: Proc. Int. Conf. Med. Image Comput. Comput.-Assist. Interv. (MICCAI)
+  links:
+    doi: https://doi.org/10.1007/978-3-319-24574-4_28
+  placements:
+  - - Proxy Task
+    - Segmentation
+  - - Evaluated Algorithm
+    - Segmentation
+  in_paper: true
+- key: ren2015faster
+  title: 'Faster R-CNN: Towards real-time object detection with region proposal networks'
+  authors: Shaoqing Ren, Kaiming He, Ross Girshick et al.
+  year: 2015
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NIPS)
+  links:
+    arxiv: https://arxiv.org/abs/1506.01497
+  placements:
+  - - Proxy Task
+    - Segmentation
+  - - Evaluated Algorithm
+    - Detection
+  in_paper: true
+- key: he2017mask
+  title: Mask R-CNN
+  authors: Kaiming He, Georgia Gkioxari, Piotr Dollár et al.
+  year: 2017
+  venue: Proc. IEEE Int. Conf. Comput. Vis. (ICCV)
+  links:
+    doi: https://doi.org/10.1109/iccv.2017.322
+  placements:
+  - - Proxy Task
+    - Segmentation
+  - - Evaluated Algorithm
+    - Segmentation
+  in_paper: true
+- key: Evaluation-2016TPAMI
+  title: A novel performance evaluation methodology for single-target trackers
+  authors: Matej Kristan, Jiří Matas, Aleš Leonardis et al.
+  year: 2016
+  venue: IEEE Trans. Pattern Anal. Mach. Intell.
+  links:
+    doi: https://doi.org/10.1109/tpami.2016.2516982
+  placements:
+  - - Proxy Task
+    - Tracking
+  - - Evaluation System
+    - Tracking
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: li2025darter
+  title: 'DARTer: Dynamic Adaptive Representation Tracker for Nighttime UAV Tracking'
+  authors: Xuzhao Li, Xuchen Li and Shiyu Hu
+  year: 2025
+  venue: Proc. Int. Conf. Multimedia Retrieval (ICMR)
+  links:
+    doi: https://doi.org/10.1145/3731715.3733473
+  placements:
+  - - Proxy Task
+    - Task challenges
+  in_paper: true
+- key: SiamFC
+  title: Fully-convolutional Siamese networks for object tracking
+  authors: Luca Bertinetto, Jack Valmadre, Joao F Henriques et al.
+  year: 2016
+  venue: Proc. Eur. Conf. Comput. Vis. (ECCV)
+  links:
+    doi: https://doi.org/10.1007/978-3-319-48881-3_56
+  placements:
+  - - Proxy Task
+    - Task challenges
+  - - Evaluated Algorithm
+    - Tracking
+  in_paper: true
+- key: DaSiamRPN
+  title: Distractor-aware Siamese networks for visual object tracking
+  authors: Zheng Zhu, Qiang Wang, Bo Li et al.
+  year: 2018
+  venue: Proc. Eur. Conf. Comput. Vis. (ECCV)
+  links:
+    doi: https://doi.org/10.1007/978-3-030-01240-3_7
+  placements:
+  - - Proxy Task
+    - Task challenges
+  - - Evaluated Algorithm
+    - Tracking
+  in_paper: true
+- key: ravi2025sam2
+  title: 'SAM 2: Segment Anything in Images and Videos'
+  authors: Nikhila Ravi, Valentin Gabeur, Yuan-Ting Hu et al.
+  year: 2025
+  venue: Proc. Int. Conf. Learn. Represent. (ICLR)
+  links:
+    arxiv: https://arxiv.org/abs/2408.00714
+  placements:
+  - - Proxy Task
+    - Capability dimensions
+  - - Data Environment
+    - Dynamic-vision datasets
+  - - Data Environment
+    - Large-scale datasets
+  - - Data Environment
+    - Large-model data
+  - - Evaluation System
+    - Emerging evaluation settings
+  - - Evaluated Algorithm
+    - Segmentation
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: TNL2k
+  title: 'Towards more flexible and accurate object tracking with natural language: Algorithms and benchmark'
+  authors: Xiao Wang, Xiujun Shu, Zhipeng Zhang et al.
+  year: 2021
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr46437.2021.01355
+  placements:
+  - - Proxy Task
+    - Capability dimensions
+  - - Data Environment
+    - Dynamic-vision datasets
+  - - Data Environment
+    - Large-scale datasets
+  in_paper: true
+- key: hu2023a
+  title: 'A Multi-modal Global Instance Tracking Benchmark (MGIT): Better Locating Target in Complex Spatio-temporal and Causal
+    Relationship'
+  authors: Shiyu Hu, Dailing Zhang, Meiqi Wu et al.
+  year: 2023
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NeurIPS) Datasets Benchmarks Track
+  links:
+    doi: https://doi.org/10.52202/075280-1087
+  placements:
+  - - Proxy Task
+    - Capability dimensions
+  - - Data Environment
+    - Dynamic-vision datasets
+  - - Data Environment
+    - Large-scale datasets
+  in_paper: true
+- key: OTB2013
+  title: 'Online object tracking: A benchmark'
+  authors: Yi Wu, Jongwoo Lim and Ming-Hsuan Yang
+  year: 2013
+  venue: Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2013.312
+  placements:
+  - - Data Environment
+    - Dynamic-vision datasets
+  - - Evaluation System
+    - Tracking
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: YT-BB
+  title: 'YouTube-BoundingBoxes: A large high-precision human-annotated data set for object detection in video'
+  authors: Esteban Real, Jonathon Shlens, Stefano Mazzocchi et al.
+  year: 2017
+  venue: Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2017.789
+  placements:
+  - - Data Environment
+    - Dynamic-vision datasets
+  - - Data Environment
+    - Large-scale datasets
+  in_paper: true
+- key: TrackingNet
+  title: 'TrackingNet: A large-scale dataset and benchmark for object tracking in the wild'
+  authors: Matthias Muller, Adel Bibi, Silvio Giancola et al.
+  year: 2018
+  venue: Proc. Eur. Conf. Comput. Vis. (ECCV)
+  links:
+    doi: https://doi.org/10.1007/978-3-030-01246-5_19
+  placements:
+  - - Data Environment
+    - Dynamic-vision datasets
+  - - Data Environment
+    - Large-scale datasets
+  - - Evaluation System
+    - Tracking
+  in_paper: true
+- key: LaSOT-ext
+  title: 'LaSOT: A high-quality large-scale single object tracking benchmark'
+  authors: Heng Fan, Hexin Bai, Liting Lin et al.
+  year: 2021
+  venue: Int. J. Comput. Vis.
+  links:
+    doi: https://doi.org/10.1007/s11263-020-01387-y
+  placements:
+  - - Data Environment
+    - Dynamic-vision datasets
+  - - Data Environment
+    - Large-scale datasets
+  - - Evaluation System
+    - Emerging evaluation settings
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: peng2024vasttrack
+  title: 'VastTrack: Vast Category Visual Object Tracking'
+  authors: Liang Peng, Junyuan Gao, Xinran Liu et al.
+  year: 2024
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NeurIPS) Datasets Benchmarks Track
+  links:
+    doi: https://doi.org/10.52202/079017-4157
+  placements:
+  - - Data Environment
+    - Dynamic-vision datasets
+  - - Data Environment
+    - Large-scale datasets
+  - - Evaluation System
+    - Emerging evaluation settings
+  in_paper: true
+- key: DTB70
+  title: 'Visual object tracking for unmanned aerial vehicles: A benchmark and new motion models'
+  authors: Siyi Li and Dit-Yan Yeung
+  year: 2017
+  venue: Proc. AAAI Conf. Artif. Intell. (AAAI)
+  links:
+    doi: https://doi.org/10.1609/aaai.v31i1.11205
+  placements:
+  - - Data Environment
+    - Dynamic-vision datasets
+  - - Data Environment
+    - Specialized scenarios
+  in_paper: true
+- key: UAVDT
+  title: 'The unmanned aerial vehicle benchmark: Object detection, tracking and baseline'
+  authors: Hongyang Yu, Guorong Li, Weigang Zhang et al.
+  year: 2020
+  venue: Int. J. Comput. Vis.
+  links:
+    doi: https://doi.org/10.1007/s11263-019-01266-1
+  placements:
+  - - Data Environment
+    - Dynamic-vision datasets
+  - - Data Environment
+    - Specialized scenarios
+  in_paper: true
+- key: KCF
+  title: High-speed tracking with kernelized correlation filters
+  authors: João F Henriques, Rui Caseiro, Pedro Martins et al.
+  year: 2015
+  venue: IEEE Trans. Pattern Anal. Mach. Intell.
+  links:
+    doi: https://doi.org/10.1109/tpami.2014.2345390
+  placements:
+  - - Data Environment
+    - Dynamic-vision datasets
+  - - Evaluated Algorithm
+    - Tracking
+  in_paper: true
+- key: VOT2019
+  title: The seventh visual object tracking VOT2019 challenge results
+  authors: Matej Kristan, Jiří Matas, Aleš Leonardis et al.
+  year: 2019
+  venue: Proc. IEEE/CVF Int. Conf. Comput. Vis. Workshops (ICCVW)
+  links:
+    doi: https://doi.org/10.1109/ICCVW.2019.00276
+  placements:
+  - - Data Environment
+    - Small-scale datasets
+  - - Data Environment
+    - Challenges and competitions
+  in_paper: true
+- key: mottaghi2014role
+  title: The role of context for object detection and semantic segmentation in the wild
+  authors: Roozbeh Mottaghi, Xianjie Chen, Xiaobai Liu et al.
+  year: 2014
+  venue: Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2014.119
+  placements:
+  - - Data Environment
+    - Challenges and competitions
+  in_paper: true
+- key: VOT2013
+  title: The Visual Object Tracking VOT2013 Challenge Results
+  authors: Matej Kristan, Roman Pflugfelder, Aleš Leonardis et al.
+  year: 2013
+  venue: Proc. IEEE Int. Conf. Comput. Vis. Workshops (ICCVW)
+  links:
+    url: https://www.votchallenge.net/vot2013/Download/vot_2013_paper.pdf
+  placements:
+  - - Data Environment
+    - Challenges and competitions
+  in_paper: true
+- key: VOT2015
+  title: The Visual Object Tracking VOT2015 Challenge Results
+  authors: Matej Kristan, Jiří Matas, Aleš Leonardis et al.
+  year: 2015
+  venue: Proc. IEEE Int. Conf. Comput. Vis. Workshops (ICCVW)
+  links:
+    doi: https://doi.org/10.1109/iccvw.2015.79
+  placements:
+  - - Data Environment
+    - Challenges and competitions
+  - - Evaluation System
+    - Tracking
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: geiger2012we
+  title: Are we ready for autonomous driving? The KITTI vision benchmark suite
+  authors: Andreas Geiger, Philip Lenz and Raquel Urtasun
+  year: 2012
+  venue: Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2012.6248074
+  placements:
+  - - Data Environment
+    - Specialized scenarios
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: zhu2018vision
+  title: Detection and Tracking Meet Drones Challenge
+  authors: Pengfei Zhu, Longyin Wen, Dawei Du et al.
+  year: 2022
+  venue: IEEE Trans. Pattern Anal. Mach. Intell.
+  links:
+    doi: https://doi.org/10.1109/tpami.2021.3119563
+  placements:
+  - - Data Environment
+    - Specialized scenarios
+  in_paper: true
+- key: gadre2024datacomp
+  title: 'DataComp: In search of the next generation of multimodal datasets'
+  authors: Samir Yitzhak Gadre, Gabriel Ilharco, Alex Fang et al.
+  year: 2023
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NeurIPS) Datasets Benchmarks Track
+  links:
+    doi: https://doi.org/10.52202/075280-1179
+  placements:
+  - - Data Environment
+    - Large-model data
+  in_paper: true
+- key: schuhmann2022laion
+  title: 'LAION-5B: An open large-scale dataset for training next generation image-text models'
+  authors: Christoph Schuhmann, Romain Beaumont, Richard Vencu et al.
+  year: 2022
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NeurIPS) Datasets Benchmarks Track
+  links:
+    doi: https://doi.org/10.52202/068431-1833
+  placements:
+  - - Data Environment
+    - Large-model data
+  in_paper: true
+- key: SAM
+  title: Segment anything
+  authors: Alexander Kirillov, Eric Mintun, Nikhila Ravi et al.
+  year: 2023
+  venue: Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)
+  links:
+    doi: https://doi.org/10.1109/iccv51070.2023.00371
+  placements:
+  - - Data Environment
+    - Large-model data
+  - - Evaluation System
+    - Emerging evaluation settings
+  - - Evaluated Algorithm
+    - Detection
+  - - Evaluated Algorithm
+    - Segmentation
+  in_paper: true
+- key: deitke2025molmo
+  title: 'Molmo and PixMo: Open Weights and Open Data for State-of-the-Art Vision-Language Models'
+  authors: Matt Deitke, Christopher Clark, Sangho Lee et al.
+  year: 2025
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr52734.2025.00018
+  placements:
+  - - Data Environment
+    - Large-model data
+  - - Evaluated Algorithm
+    - Large models
+  in_paper: true
+- key: wiedmann2025finevision
+  title: 'FineVision: Open Data Is All You Need'
+  authors: Luis Wiedmann, Orr Zohar, Amir Mahla et al.
+  year: 2026
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NeurIPS) Evaluations Datasets Track
+  links:
+    arxiv: https://arxiv.org/abs/2510.17269
+  placements:
+  - - Data Environment
+    - Large-model data
+  - - Evaluation System
+    - Pitfalls
+  in_paper: true
+- key: bernardin2008evaluating
+  title: 'Evaluating Multiple Object Tracking Performance: The CLEAR MOT Metrics'
+  authors: Keni Bernardin and Rainer Stiefelhagen
+  year: 2008
+  venue: EURASIP J. Image Video Process.
+  links:
+    url: https://link.springer.com/article/10.1155/2008/246309
+  placements:
+  - - Evaluation System
+    - Tracking
+  in_paper: true
+- key: ristani2016performance
+  title: Performance Measures and a Data Set for Multi-Target, Multi-Camera Tracking
+  authors: Ergys Ristani, Francesco Solera, Roger Zou et al.
+  year: 2016
+  venue: Proc. Eur. Conf. Comput. Vis. Workshops (ECCVW)
+  links:
+    doi: https://doi.org/10.1007/978-3-319-48881-3_2
+  placements:
+  - - Evaluation System
+    - Tracking
+  in_paper: true
+- key: luiten2021hota
+  title: 'HOTA: A Higher Order Metric for Evaluating Multi-Object Tracking'
+  authors: Jonathon Luiten, Aljoša Ošep, Patrick Dendorfer et al.
+  year: 2021
+  venue: Int. J. Comput. Vis.
+  links:
+    doi: https://doi.org/10.1007/s11263-020-01375-2
+  placements:
+  - - Evaluation System
+    - Tracking
+  in_paper: true
+- key: fu2023mme
+  title: 'MME: A Comprehensive Evaluation Benchmark for Multimodal Large Language Models'
+  authors: Chaoyou Fu, Peixian Chen, Yunhang Shen et al.
+  year: 2025
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NeurIPS) Datasets Benchmarks Track
+  links:
+    doi: https://doi.org/10.52202/085713-4899
+  placements:
+  - - Evaluation System
+    - Large models
+  in_paper: true
+- key: he2024cmmu
+  title: 'CMMU: A Benchmark for Chinese Multi-modal Multi-type Question Understanding and Reasoning'
+  authors: Zheqi He, Xinya Wu, Pengfei Zhou et al.
+  year: 2024
+  venue: Proc. Int. Joint Conf. Artif. Intell. (IJCAI)
+  links:
+    doi: https://doi.org/10.24963/ijcai.2024/92
+  placements:
+  - - Evaluation System
+    - Large models
+  in_paper: true
+- key: yue2025mmmupro
+  title: 'MMMU-Pro: A More Robust Multi-discipline Multimodal Understanding Benchmark'
+  authors: Xiang Yue, Tianyu Zheng, Yuansheng Ni et al.
+  year: 2025
+  venue: Proc. Annu. Meeting Assoc. Comput. Linguistics (ACL)
+  links:
+    doi: https://doi.org/10.18653/v1/2025.acl-long.736
+  placements:
+  - - Evaluation System
+    - Large models
+  in_paper: true
+- key: gurari2018vizwiz
+  title: 'VizWiz Grand Challenge: Answering Visual Questions from Blind People'
+  authors: Danna Gurari, Qing Li, Abigale J. Stangl et al.
+  year: 2018
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2018.00380
+  placements:
+  - - Evaluation System
+    - Large models
+  in_paper: true
+- key: yu2024mmvet
+  title: 'MM-Vet: Evaluating Large Multimodal Models for Integrated Capabilities'
+  authors: Weihao Yu, Zhengyuan Yang, Linjie Li et al.
+  year: 2024
+  venue: Proc. Int. Conf. Mach. Learn. (ICML)
+  links:
+    arxiv: https://arxiv.org/abs/2308.02490
+  placements:
+  - - Evaluation System
+    - Large models
+  in_paper: true
+- key: bitton2023visit
+  title: 'VisIT-Bench: A Dynamic Benchmark for Evaluating Instruction-Following Vision-and-Language Models'
+  authors: Yonatan Bitton, Hritik Bansal, Jack Hessel et al.
+  year: 2023
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NeurIPS) Datasets Benchmarks Track
+  links:
+    doi: https://doi.org/10.52202/075280-1169
+  placements:
+  - - Evaluation System
+    - Large models
+  in_paper: true
+- key: zheng2023judging
+  title: Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena
+  authors: Lianmin Zheng, Wei-Lin Chiang, Ying Sheng et al.
+  year: 2023
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NeurIPS) Datasets Benchmarks Track
+  links:
+    doi: https://doi.org/10.52202/075280-2020
+  placements:
+  - - Evaluation System
+    - Large models
+  - - Evaluation System
+    - Pitfalls
+  in_paper: true
+- key: rohrbach2018object
+  title: Object Hallucination in Image Captioning
+  authors: Anna Rohrbach, Lisa Anne Hendricks, Kaylee Burns et al.
+  year: 2018
+  venue: Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP)
+  links:
+    url: https://aclanthology.org/D18-1437/
+  placements:
+  - - Evaluation System
+    - Large models
+  in_paper: true
+- key: guan2024hallusionbench
+  title: 'HallusionBench: An Advanced Diagnostic Suite for Entangled Language Hallucination and Visual Illusion in Large Vision-Language
+    Models'
+  authors: Tianrui Guan, Fuxiao Liu, Xiyang Wu et al.
+  year: 2024
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr52733.2024.01363
+  placements:
+  - - Evaluation System
+    - Large models
+  in_paper: true
+- key: sun2024mmhal
+  title: Aligning Large Multimodal Models with Factually Augmented RLHF
+  authors: Zhiqing Sun, Sheng Shen, Shengcao Cao et al.
+  year: 2024
+  venue: Findings Assoc. Comput. Linguistics (ACL)
+  links:
+    doi: https://doi.org/10.18653/v1/2024.findings-acl.775
+  placements:
+  - - Evaluation System
+    - Large models
+  - - Evaluation System
+    - Pitfalls
+  in_paper: true
+- key: fu2024blink
+  title: 'BLINK: Multimodal Large Language Models Can See but Not Perceive'
+  authors: Xingyu Fu, Yushi Hu, Bangzheng Li et al.
+  year: 2024
+  venue: Proc. Eur. Conf. Comput. Vis. (ECCV)
+  links:
+    doi: https://doi.org/10.1007/978-3-031-73337-6_9
+  placements:
+  - - Evaluation System
+    - Large models
+  in_paper: true
+- key: yang2025thinking
+  title: 'Thinking in Space: How Multimodal Large Language Models See, Remember, and Recall Spaces'
+  authors: Jihan Yang, Shusheng Yang, Anjali W. Gupta et al.
+  year: 2025
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr52734.2025.00994
+  placements:
+  - - Evaluation System
+    - Large models
+  in_paper: true
+- key: liu2024ocrbench
+  title: 'OCRBench: On the Hidden Mystery of OCR in Large Multimodal Models'
+  authors: Yuliang Liu, Zhang Li, Mingxin Huang et al.
+  year: 2024
+  venue: Sci. China Inf. Sci.
+  links:
+    doi: https://doi.org/10.1007/s11432-024-4235-6
+  placements:
+  - - Evaluation System
+    - Large models
+  in_paper: true
+- key: li2024mvbench
+  title: 'MVBench: A Comprehensive Multi-modal Video Understanding Benchmark'
+  authors: Kunchang Li, Yali Wang, Yinan He et al.
+  year: 2024
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr52733.2024.02095
+  placements:
+  - - Evaluation System
+    - Large models
+  - - Evaluation System
+    - Emerging evaluation settings
+  in_paper: true
+- key: xiao2021next
+  title: 'NExT-QA: Next Phase of Question-Answering to Explaining Temporal Actions'
+  authors: Junbin Xiao, Xindi Shang, Angela Yao et al.
+  year: 2021
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr46437.2021.00965
+  placements:
+  - - Evaluation System
+    - Large models
+  in_paper: true
+- key: mangalam2023egoschema
+  title: 'EgoSchema: A Diagnostic Benchmark for Very Long-form Video Language Understanding'
+  authors: Karttikeya Mangalam, Raiymbek Akshulakov and Jitendra Malik
+  year: 2023
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NeurIPS) Datasets Benchmarks Track
+  links:
+    doi: https://doi.org/10.52202/075280-2004
+  placements:
+  - - Evaluation System
+    - Large models
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: gao2017tall
+  title: 'TALL: Temporal Activity Localization via Language Query'
+  authors: Jiyang Gao, Chen Sun, Zhenheng Yang et al.
+  year: 2017
+  venue: Proc. IEEE Int. Conf. Comput. Vis. (ICCV)
+  links:
+    doi: https://doi.org/10.1109/iccv.2017.563
+  placements:
+  - - Evaluation System
+    - Large models
+  in_paper: true
+- key: lei2021qvhighlights
+  title: Detecting Moments and Highlights in Videos via Natural Language Queries
+  authors: Jie Lei, Tamara L. Berg and Mohit Bansal
+  year: 2021
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)
+  links:
+    arxiv: https://arxiv.org/abs/2107.09609
+  placements:
+  - - Evaluation System
+    - Large models
+  in_paper: true
+- key: xiao2024nextgqa
+  title: Can I Trust Your Answer? Visually Grounded Video Question Answering
+  authors: Junbin Xiao, Angela Yao, Yicong Li et al.
+  year: 2024
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr52733.2024.01254
+  placements:
+  - - Evaluation System
+    - Large models
+  - - Evaluation System
+    - Emerging evaluation settings
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: xie2024osworld
+  title: 'OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments'
+  authors: Tianbao Xie, Danyang Zhang, Jixuan Chen et al.
+  year: 2024
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NeurIPS) Datasets Benchmarks Track
+  links:
+    doi: https://doi.org/10.52202/079017-1650
+  placements:
+  - - Evaluation System
+    - Large models
+  - - Evaluation System
+    - Emerging evaluation settings
+  - - Evaluation System
+    - Pitfalls
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: salimans2016improved
+  title: Improved Techniques for Training GANs
+  authors: Tim Salimans, Ian Goodfellow, Wojciech Zaremba et al.
+  year: 2016
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NIPS)
+  links:
+    arxiv: https://arxiv.org/abs/1606.03498
+  placements:
+  - - Evaluation System
+    - Large models
+  in_paper: true
+- key: heusel2017gans
+  title: GANs trained by a two time-scale update rule converge to a local Nash equilibrium
+  authors: Martin Heusel, Hubert Ramsauer, Thomas Unterthiner et al.
+  year: 2017
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NIPS)
+  links:
+    arxiv: https://arxiv.org/abs/1706.08500
+  placements:
+  - - Evaluation System
+    - Large models
+  in_paper: true
+- key: hessel2021clipscore
+  title: 'CLIPScore: A Reference-free Evaluation Metric for Image Captioning'
+  authors: Jack Hessel, Ari Holtzman, Maxwell Forbes et al.
+  year: 2021
+  venue: Proc. Conf. Empirical Methods Natural Lang. Process. (EMNLP)
+  links:
+    doi: https://doi.org/10.18653/v1/2021.emnlp-main.595
+  placements:
+  - - Evaluation System
+    - Large models
+  in_paper: true
+- key: huang2023t2icompbench
+  title: 'T2I-CompBench: A Comprehensive Benchmark for Open-World Compositional Text-to-Image Generation'
+  authors: Kaiyi Huang, Kaiyue Sun, Enze Xie et al.
+  year: 2023
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NeurIPS) Datasets Benchmarks Track
+  links:
+    doi: https://doi.org/10.52202/075280-3443
+  placements:
+  - - Evaluation System
+    - Large models
+  - - Evaluation System
+    - Emerging evaluation settings
+  in_paper: true
+- key: ghosh2023geneval
+  title: 'GenEval: An Object-Focused Framework for Evaluating Text-to-Image Alignment'
+  authors: Dhruba Ghosh, Hannaneh Hajishirzi and Ludwig Schmidt
+  year: 2023
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NeurIPS) Datasets Benchmarks Track
+  links:
+    doi: https://doi.org/10.52202/075280-2270
+  placements:
+  - - Evaluation System
+    - Large models
+  - - Evaluation System
+    - Emerging evaluation settings
+  - - Evaluation System
+    - Pitfalls
+  in_paper: true
+- key: huang2024vbench
+  title: 'VBench: Comprehensive Benchmark Suite for Video Generative Models'
+  authors: Ziqi Huang, Yinan He, Jiashuo Yu et al.
+  year: 2024
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr52733.2024.02060
+  placements:
+  - - Evaluation System
+    - Large models
+  - - Evaluation System
+    - Emerging evaluation settings
+  in_paper: true
+- key: xu2023imagereward
+  title: 'ImageReward: Learning and Evaluating Human Preferences for Text-to-Image Generation'
+  authors: Jiazheng Xu, Xiao Liu, Yuchen Wu et al.
+  year: 2023
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)
+  links:
+    doi: https://doi.org/10.52202/075280-0700
+  placements:
+  - - Evaluation System
+    - Large models
+  in_paper: true
+- key: achiam2023gpt
+  title: GPT-4 Technical Report
+  authors: OpenAI
+  year: 2023
+  venue: Technical report, arXiv:2303.08774
+  links:
+    arxiv: https://arxiv.org/abs/2303.08774
+  placements:
+  - - Evaluation System
+    - Large models
+  - - Evaluated Algorithm
+    - Large models
+  in_paper: true
+- key: chen2024mllm
+  title: 'MLLM-as-a-Judge: Assessing Multimodal LLM-as-a-Judge with Vision-Language Benchmark'
+  authors: Dongping Chen, Ruoxi Chen, Shilin Zhang et al.
+  year: 2024
+  venue: Proc. Int. Conf. Mach. Learn. (ICML)
+  links:
+    arxiv: https://arxiv.org/abs/2402.04788
+  placements:
+  - - Evaluation System
+    - Large models
+  in_paper: true
+- key: carion2026sam3
+  title: 'SAM 3: Segment Anything with Concepts'
+  authors: Nicolas Carion, Laura Gustafson, Yuan-Ting Hu et al.
+  year: 2026
+  venue: Proc. Int. Conf. Learn. Represent. (ICLR)
+  links:
+    arxiv: https://arxiv.org/abs/2511.16719
+  placements:
+  - - Evaluation System
+    - Emerging evaluation settings
+  - - Evaluation System
+    - Pitfalls
+  - - Evaluated Algorithm
+    - Segmentation
+  - - Evaluated Algorithm
+    - Large models
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: vaze2021open
+  title: 'Open-Set Recognition: A Good Closed-Set Classifier Is All You Need?'
+  authors: Sagar Vaze, Kai Han, Andrea Vedaldi et al.
+  year: 2022
+  venue: Proc. Int. Conf. Learn. Represent. (ICLR)
+  links:
+    arxiv: https://arxiv.org/abs/2110.06207
+  placements:
+  - - Evaluation System
+    - Emerging evaluation settings
+  in_paper: true
+- key: raza2026transparency
+  title: 'Transparency in Agentic AI: A Survey of Interpretability, Explainability, and Governance'
+  authors: Shaina Raza, Ahmed Y. Radwan, Sindhuja Chaduvula et al.
+  year: 2026
+  venue: SSRN Electronic Journal
+  links:
+    doi: https://doi.org/10.2139/ssrn.7030899
+  placements:
+  - - Evaluation System
+    - Emerging evaluation settings
+  in_paper: true
+- key: kynkaanniemi2023role
+  title: The Role of ImageNet Classes in Fréchet Inception Distance
+  authors: Tuomas Kynkäänniemi, Tero Karras, Miika Aittala et al.
+  year: 2023
+  venue: Proc. Int. Conf. Learn. Represent. (ICLR)
+  links:
+    arxiv: https://arxiv.org/abs/2203.06026
+  placements:
+  - - Evaluation System
+    - Emerging evaluation settings
+  in_paper: true
+- key: feng2026narrlv
+  title: 'NarrLV: Towards a Comprehensive Narrative-Centric Evaluation for Long Video Generation'
+  authors: Xiaokun Feng, Haiming Yu, Meiqi Wu et al.
+  year: 2026
+  venue: Proc. Int. Conf. Learn. Represent. (ICLR)
+  links:
+    arxiv: https://arxiv.org/abs/2507.11245
+  placements:
+  - - Evaluation System
+    - Emerging evaluation settings
+  in_paper: true
+- key: li2026causalstep
+  title: 'CausalStep: A Benchmark for Explicit Stepwise Causal Reasoning in Videos'
+  authors: Xuchen Li, Xuzhao Li, Shiyu Hu et al.
+  year: 2026
+  venue: Proc. AAAI Conf. Artif. Intell. (AAAI)
+  links:
+    doi: https://doi.org/10.1609/aaai.v40i8.37582
+  placements:
+  - - Evaluation System
+    - Emerging evaluation settings
+  in_paper: true
+- key: hoiem2012diagnosing
+  title: Diagnosing Error in Object Detectors
+  authors: Derek Hoiem, Yodsawalai Chodpathumwan and Qieyun Dai
+  year: 2012
+  venue: Proc. Eur. Conf. Comput. Vis. (ECCV)
+  links:
+    doi: https://doi.org/10.1007/978-3-642-33712-3_25
+  placements:
+  - - Evaluation System
+    - Pitfalls
+  in_paper: true
+- key: davis2006relationship
+  title: The Relationship between Precision-Recall and ROC Curves
+  authors: Jesse Davis and Mark Goadrich
+  year: 2006
+  venue: Proc. Int. Conf. Mach. Learn. (ICML)
+  links:
+    doi: https://doi.org/10.1145/1143844.1143874
+  placements:
+  - - Evaluation System
+    - Pitfalls
+  in_paper: true
+- key: ma2018shufflenet
+  title: 'ShuffleNet V2: Practical guidelines for efficient CNN architecture design'
+  authors: Ningning Ma, Xiangyu Zhang, Hai-Tao Zheng et al.
+  year: 2018
+  venue: Proc. Eur. Conf. Comput. Vis. (ECCV)
+  links:
+    doi: https://doi.org/10.1007/978-3-030-01264-9_8
+  placements:
+  - - Evaluation System
+    - Pitfalls
+  in_paper: true
+- key: bouthillier2021accounting
+  title: Accounting for Variance in Machine Learning Benchmarks
+  authors: Xavier Bouthillier, Pierre Delaunay, Mirko Bronzi et al.
+  year: 2021
+  venue: Proc. Mach. Learn. Syst. (MLSys)
+  links:
+    arxiv: https://arxiv.org/abs/2103.03098
+  placements:
+  - - Evaluation System
+    - Pitfalls
+  in_paper: true
+- key: sotverse
+  title: 'SOTVerse: A User-Defined Task Space of Single Object Tracking'
+  authors: Shiyu Hu, Xin Zhao and Kaiqi Huang
+  year: 2024
+  venue: Int. J. Comput. Vis.
+  links:
+    doi: https://doi.org/10.1007/s11263-023-01908-5
+  placements:
+  - - Evaluation System
+    - Pitfalls
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: zhang2025lmmseval
+  title: 'LMMs-Eval: Reality Check on the Evaluation of Large Multimodal Models'
+  authors: Kaichen Zhang, Bo Li, Peiyuan Zhang et al.
+  year: 2025
+  venue: Findings Assoc. Comput. Linguistics (NAACL)
+  links:
+    doi: https://doi.org/10.18653/v1/2025.findings-naacl.51
+  placements:
+  - - Evaluation System
+    - Pitfalls
+  in_paper: true
+- key: hendrycks2021natural
+  title: Natural Adversarial Examples
+  authors: Dan Hendrycks, Kevin Zhao, Steven Basart et al.
+  year: 2021
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr46437.2021.01501
+  placements:
+  - - Evaluation System
+    - Pitfalls
+  in_paper: true
+- key: barbu2019objectnet
+  title: 'ObjectNet: A Large-scale Bias-controlled Dataset for Pushing the Limits of Object Recognition Models'
+  authors: Andrei Barbu, David Mayo, Julian Alverio et al.
+  year: 2019
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)
+  links:
+    url: https://papers.nips.cc/paper_files/paper/2019/hash/97af07a14cacba681feacf3012730892-Abstract.html
+  placements:
+  - - Evaluation System
+    - Pitfalls
+  in_paper: true
+- key: torralba2011unbiased
+  title: Unbiased Look at Dataset Bias
+  authors: Antonio Torralba and Alexei A. Efros
+  year: 2011
+  venue: Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2011.5995347
+  placements:
+  - - Evaluation System
+    - Pitfalls
+  - - Evaluated Algorithm
+    - Classification
+  in_paper: true
+- key: guo2017calibration
+  title: On Calibration of Modern Neural Networks
+  authors: Chuan Guo, Geoff Pleiss, Yu Sun et al.
+  year: 2017
+  venue: Proc. Int. Conf. Mach. Learn. (ICML)
+  links:
+    arxiv: https://arxiv.org/abs/1706.04599
+  placements:
+  - - Evaluation System
+    - Pitfalls
+  in_paper: true
+- key: wang2024fair
+  title: Large Language Models are not Fair Evaluators
+  authors: Peiyi Wang, Lei Li, Liang Chen et al.
+  year: 2024
+  venue: Proc. Annu. Meeting Assoc. Comput. Linguistics (ACL)
+  links:
+    doi: https://doi.org/10.18653/v1/2024.acl-long.511
+  placements:
+  - - Evaluation System
+    - Pitfalls
+  in_paper: true
+- key: shanmugam2021better
+  title: Better Aggregation in Test-Time Augmentation
+  authors: Divya Shanmugam, Davis Blalock, Guha Balakrishnan et al.
+  year: 2021
+  venue: Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)
+  links:
+    doi: https://doi.org/10.1109/iccv48922.2021.00125
+  placements:
+  - - Evaluation System
+    - Pitfalls
+  in_paper: true
+- key: foret2021sharpness
+  title: Sharpness-Aware Minimization for Efficiently Improving Generalization
+  authors: Pierre Foret, Ariel Kleiner, Hossein Mobahi et al.
+  year: 2021
+  venue: Proc. Int. Conf. Learn. Represent. (ICLR)
+  links:
+    arxiv: https://arxiv.org/abs/2010.01412
+  placements:
+  - - Evaluated Algorithm
+    - Classification
+  in_paper: true
+- key: srivastava2024omnivec2
+  title: OmniVec2—A Novel Transformer based Network for Large Scale Multimodal and Multitask Learning
+  authors: Siddharth Srivastava and Gaurav Sharma
+  year: 2024
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr52733.2024.02588
+  placements:
+  - - Evaluated Algorithm
+    - Classification
+  in_paper: true
+- key: csurka2004visual
+  title: Visual categorization with bags of keypoints
+  authors: Gabriella Csurka, Christopher Dance, Lixin Fan et al.
+  year: 2004
+  venue: Proc. ECCV Workshop Stat. Learn. Comput. Vis.
+  links:
+    url: https://people.eecs.berkeley.edu/~efros/courses/AP06/Papers/csurka-eccv-04.pdf
+  placements:
+  - - Evaluated Algorithm
+    - Classification
+  in_paper: true
+- key: dalal2005histograms
+  title: Histograms of oriented gradients for human detection
+  authors: Navneet Dalal and Bill Triggs
+  year: 2005
+  venue: Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2005.177
+  placements:
+  - - Evaluated Algorithm
+    - Classification
+  - - Evaluated Algorithm
+    - Detection
+  in_paper: true
+- key: lazebnik2006beyond
+  title: 'Beyond bags of features: Spatial pyramid matching for recognizing natural scene categories'
+  authors: Svetlana Lazebnik, Cordelia Schmid and Jean Ponce
+  year: 2006
+  venue: Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2006.68
+  placements:
+  - - Evaluated Algorithm
+    - Classification
+  in_paper: true
+- key: krizhevsky2012imagenet
+  title: ImageNet classification with deep convolutional neural networks
+  authors: Alex Krizhevsky, Ilya Sutskever and Geoffrey E Hinton
+  year: 2012
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NIPS)
+  links:
+    url: https://papers.nips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html
+  placements:
+  - - Evaluated Algorithm
+    - Classification
+  in_paper: true
+- key: simonyan2014very
+  title: Very deep convolutional networks for large-scale image recognition
+  authors: Karen Simonyan and Andrew Zisserman
+  year: 2015
+  venue: Proc. Int. Conf. Learn. Represent. (ICLR)
+  links:
+    arxiv: https://arxiv.org/abs/1409.1556
+  placements:
+  - - Evaluated Algorithm
+    - Classification
+  in_paper: true
+- key: ResNet
+  title: Deep residual learning for image recognition
+  authors: Kaiming He, Xiangyu Zhang, Shaoqing Ren et al.
+  year: 2016
+  venue: Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2016.90
+  placements:
+  - - Evaluated Algorithm
+    - Classification
+  in_paper: true
+- key: huang2017densely
+  title: Densely connected convolutional networks
+  authors: Gao Huang, Zhuang Liu, Laurens van der Maaten et al.
+  year: 2017
+  venue: Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2017.243
+  placements:
+  - - Evaluated Algorithm
+    - Classification
+  in_paper: true
+- key: wang2017residual
+  title: Residual attention network for image classification
+  authors: Fei Wang, Mengqing Jiang, Chen Qian et al.
+  year: 2017
+  venue: Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    arxiv: https://arxiv.org/abs/1704.06904
+  placements:
+  - - Evaluated Algorithm
+    - Classification
+  in_paper: true
+- key: woo2018cbam
+  title: 'CBAM: Convolutional block attention module'
+  authors: Sanghyun Woo, Jongchan Park, Joon-Young Lee et al.
+  year: 2018
+  venue: Proc. Eur. Conf. Comput. Vis. (ECCV)
+  links:
+    arxiv: https://arxiv.org/abs/1807.06521
+  placements:
+  - - Evaluated Algorithm
+    - Classification
+  in_paper: true
+- key: dosovitskiy2020image
+  title: 'An Image is Worth 16×16 Words: Transformers for Image Recognition at Scale'
+  authors: Alexey Dosovitskiy, Lucas Beyer, Alexander Kolesnikov et al.
+  year: 2021
+  venue: Proc. Int. Conf. Learn. Represent. (ICLR)
+  links:
+    arxiv: https://arxiv.org/abs/2010.11929
+  placements:
+  - - Evaluated Algorithm
+    - Classification
+  in_paper: true
+- key: Transformer
+  title: Attention is all you need
+  authors: Ashish Vaswani, Noam Shazeer, Niki Parmar et al.
+  year: 2017
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NIPS)
+  links:
+    arxiv: https://arxiv.org/abs/1706.03762
+  placements:
+  - - Evaluated Algorithm
+    - Classification
+  in_paper: true
+- key: simeoni2025dinov3
+  title: DINOv3
+  authors: Oriane Siméoni, Huy V. Vo, Maximilian Seitzer et al.
+  year: 2026
+  venue: Trans. Mach. Learn. Res.
+  links:
+    arxiv: https://arxiv.org/abs/2508.10104
+  placements:
+  - - Evaluated Algorithm
+    - Classification
+  in_paper: true
+- key: bolya2025perception
+  title: 'Perception Encoder: The Best Visual Embeddings Are Not at the Output of the Network'
+  authors: Daniel Bolya, Po-Yao Huang, Peize Sun et al.
+  year: 2025
+  venue: Proc. Adv. Neural Inf. Process. Syst. (NeurIPS)
+  links:
+    doi: https://doi.org/10.52202/085713-2036
+  placements:
+  - - Evaluated Algorithm
+    - Classification
+  in_paper: true
+- key: sandler2018mobilenetv2
+  title: 'MobileNetV2: Inverted residuals and linear bottlenecks'
+  authors: Mark Sandler, Andrew Howard, Menglong Zhu et al.
+  year: 2018
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2018.00474
+  placements:
+  - - Evaluated Algorithm
+    - Classification
+  in_paper: true
+- key: zhang2018shufflenet
+  title: 'ShuffleNet: An extremely efficient convolutional neural network for mobile devices'
+  authors: Xiangyu Zhang, Xinyu Zhou, Mengxiao Lin et al.
+  year: 2018
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2018.00716
+  placements:
+  - - Evaluated Algorithm
+    - Classification
+  in_paper: true
+- key: hendrycks2020augmix
+  title: 'AugMix: A Simple Data Processing Method to Improve Robustness and Uncertainty'
+  authors: Dan Hendrycks, Norman Mu, Ekin D. Cubuk et al.
+  year: 2020
+  venue: Proc. Int. Conf. Learn. Represent. (ICLR)
+  links:
+    arxiv: https://arxiv.org/abs/1912.02781
+  placements:
+  - - Evaluated Algorithm
+    - Classification
+  in_paper: true
+- key: ghiasi2021simple
+  title: Simple copy-paste is a strong data augmentation method for instance segmentation
+  authors: Golnaz Ghiasi, Yin Cui, Aravind Srinivas et al.
+  year: 2021
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr46437.2021.00294
+  placements:
+  - - Evaluated Algorithm
+    - Detection
+  in_paper: true
+- key: zong2023detrs
+  title: DETRs with collaborative hybrid assignments training
+  authors: Zhuofan Zong, Guanglu Song and Yu Liu
+  year: 2023
+  venue: Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)
+  links:
+    doi: https://doi.org/10.1109/iccv51070.2023.00621
+  placements:
+  - - Evaluated Algorithm
+    - Detection
+  in_paper: true
+- key: viola2004robust
+  title: Robust real-time face detection
+  authors: Paul Viola and Michael J Jones
+  year: 2004
+  venue: Int. J. Comput. Vis.
+  links:
+    doi: https://doi.org/10.1109/iccv.2001.937709
+  placements:
+  - - Evaluated Algorithm
+    - Detection
+  in_paper: true
+- key: felzenszwalb2008discriminatively
+  title: A discriminatively trained, multiscale, deformable part model
+  authors: Pedro Felzenszwalb, David McAllester and Deva Ramanan
+  year: 2008
+  venue: Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2008.4587597
+  placements:
+  - - Evaluated Algorithm
+    - Detection
+  in_paper: true
+- key: girshick2014rich
+  title: Rich feature hierarchies for accurate object detection and semantic segmentation
+  authors: Ross Girshick, Jeff Donahue, Trevor Darrell et al.
+  year: 2014
+  venue: Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2014.81
+  placements:
+  - - Evaluated Algorithm
+    - Detection
+  in_paper: true
+- key: girshick2015fast
+  title: Fast R-CNN
+  authors: Ross Girshick
+  year: 2015
+  venue: Proc. IEEE Int. Conf. Comput. Vis. (ICCV)
+  links:
+    doi: https://doi.org/10.1109/iccv.2015.169
+  placements:
+  - - Evaluated Algorithm
+    - Detection
+  in_paper: true
+- key: lin2017feature
+  title: Feature pyramid networks for object detection
+  authors: Tsung-Yi Lin, Piotr Dollár, Ross Girshick et al.
+  year: 2017
+  venue: Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2017.106
+  placements:
+  - - Evaluated Algorithm
+    - Detection
+  in_paper: true
+- key: redmon2016you
+  title: 'You only look once: Unified, real-time object detection'
+  authors: Joseph Redmon, Santosh Divvala, Ross Girshick et al.
+  year: 2016
+  venue: Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2016.91
+  placements:
+  - - Evaluated Algorithm
+    - Detection
+  in_paper: true
+- key: liu2016ssd
+  title: 'SSD: Single shot multibox detector'
+  authors: Wei Liu, Dragomir Anguelov, Dumitru Erhan et al.
+  year: 2016
+  venue: Proc. Eur. Conf. Comput. Vis. (ECCV)
+  links:
+    arxiv: https://arxiv.org/abs/1512.02325
+  placements:
+  - - Evaluated Algorithm
+    - Detection
+  in_paper: true
+- key: lin2017focal
+  title: Focal loss for dense object detection
+  authors: Tsung-Yi Lin, Priya Goyal, Ross Girshick et al.
+  year: 2017
+  venue: Proc. IEEE Int. Conf. Comput. Vis. (ICCV)
+  links:
+    doi: https://doi.org/10.1109/iccv.2017.324
+  placements:
+  - - Evaluated Algorithm
+    - Detection
+  in_paper: true
+- key: tian2019fcos
+  title: 'FCOS: Fully Convolutional One-Stage Object Detection'
+  authors: Zhi Tian, Chunhua Shen, Hao Chen et al.
+  year: 2019
+  venue: Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)
+  links:
+    doi: https://doi.org/10.1109/iccv.2019.00972
+  placements:
+  - - Evaluated Algorithm
+    - Detection
+  in_paper: true
+- key: carion2020end
+  title: End-to-end object detection with transformers
+  authors: Nicolas Carion, Francisco Massa, Gabriel Synnaeve et al.
+  year: 2020
+  venue: Proc. Eur. Conf. Comput. Vis. (ECCV)
+  links:
+    doi: https://doi.org/10.1007/978-3-030-58452-8_13
+  placements:
+  - - Evaluated Algorithm
+    - Detection
+  in_paper: true
+- key: zhu2020deformable
+  title: 'Deformable DETR: Deformable transformers for end-to-end object detection'
+  authors: Xizhou Zhu, Weijie Su, Lewei Lu et al.
+  year: 2021
+  venue: Proc. Int. Conf. Learn. Represent. (ICLR)
+  links:
+    arxiv: https://arxiv.org/abs/2010.04159
+  placements:
+  - - Evaluated Algorithm
+    - Detection
+  in_paper: true
+- key: liu2021swin
+  title: 'Swin transformer: Hierarchical vision transformer using shifted windows'
+  authors: Ze Liu, Yutong Lin, Yue Cao et al.
+  year: 2021
+  venue: Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)
+  links:
+    doi: https://doi.org/10.1109/iccv48922.2021.00986
+  placements:
+  - - Evaluated Algorithm
+    - Detection
+  in_paper: true
+- key: cai2018cascade
+  title: 'Cascade R-CNN: Delving into High Quality Object Detection'
+  authors: Zhaowei Cai and Nuno Vasconcelos
+  year: 2018
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2018.00644
+  placements:
+  - - Evaluated Algorithm
+    - Detection
+  in_paper: true
+- key: tan2020equalization
+  title: Equalization Loss for Long-Tailed Object Recognition
+  authors: Jingru Tan, Changbao Wang, Buyu Li et al.
+  year: 2020
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr42600.2020.01168
+  placements:
+  - - Evaluated Algorithm
+    - Detection
+  in_paper: true
+- key: gu2022open
+  title: Open-vocabulary Object Detection via Vision and Language Knowledge Distillation
+  authors: Xiuye Gu, Tsung-Yi Lin, Weicheng Kuo et al.
+  year: 2022
+  venue: Proc. Int. Conf. Learn. Represent. (ICLR)
+  links:
+    arxiv: https://arxiv.org/abs/2104.13921
+  placements:
+  - - Evaluated Algorithm
+    - Detection
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: li2022grounded
+  title: Grounded Language-Image Pre-training
+  authors: Liunian Harold Li, Pengchuan Zhang, Haotian Zhang et al.
+  year: 2022
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr52688.2022.01069
+  placements:
+  - - Evaluated Algorithm
+    - Detection
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: zhao2024rtdetr
+  title: DETRs Beat YOLOs on Real-time Object Detection
+  authors: Yian Zhao, Wenyu Lv, Shangliang Xu et al.
+  year: 2024
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr52733.2024.01605
+  placements:
+  - - Evaluated Algorithm
+    - Detection
+  in_paper: true
+- key: robinson2026rfdetr
+  title: 'RF-DETR: Neural Architecture Search for Real-Time Detection Transformers'
+  authors: Isaac Robinson, Peter Robicheaux, Matvei Popov et al.
+  year: 2026
+  venue: Proc. Int. Conf. Learn. Represent. (ICLR)
+  links:
+    arxiv: https://arxiv.org/abs/2511.09554
+  placements:
+  - - Evaluated Algorithm
+    - Detection
+  in_paper: true
+- key: cheng2024yoloworld
+  title: 'YOLO-World: Real-Time Open-Vocabulary Object Detection'
+  authors: Tianheng Cheng, Lin Song, Yixiao Ge et al.
+  year: 2024
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr52733.2024.01599
+  placements:
+  - - Evaluated Algorithm
+    - Detection
+  in_paper: true
+- key: wang2023internimage
+  title: 'InternImage: Exploring large-scale vision foundation models with deformable convolutions'
+  authors: Wenhai Wang, Jifeng Dai, Zhe Chen et al.
+  year: 2023
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr52729.2023.01385
+  placements:
+  - - Evaluated Algorithm
+    - Segmentation
+  in_paper: true
+- key: li2023mask
+  title: 'Mask DINO: Towards a unified transformer-based framework for object detection and segmentation'
+  authors: Feng Li, Hao Zhang, Huaizhe Xu et al.
+  year: 2023
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr52729.2023.00297
+  placements:
+  - - Evaluated Algorithm
+    - Segmentation
+  in_paper: true
+- key: kerssies2025your
+  title: Your ViT is secretly an image segmentation model
+  authors: Tommie Kerssies, Niccolò Cavagnero, Alexander Hermans et al.
+  year: 2025
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr52734.2025.02356
+  placements:
+  - - Evaluated Algorithm
+    - Segmentation
+  in_paper: true
+- key: vincent1991watersheds
+  title: 'Watersheds in digital spaces: An efficient algorithm based on immersion simulations'
+  authors: Luc Vincent and Pierre Soille
+  year: 1991
+  venue: IEEE Trans. Pattern Anal. Mach. Intell.
+  links:
+    doi: https://doi.org/10.1109/34.87344
+  placements:
+  - - Evaluated Algorithm
+    - Segmentation
+  in_paper: true
+- key: cheng1995mean
+  title: Mean shift, mode seeking, and clustering
+  authors: Yizong Cheng
+  year: 1995
+  venue: IEEE Trans. Pattern Anal. Mach. Intell.
+  links:
+    doi: https://doi.org/10.1109/34.400568
+  placements:
+  - - Evaluated Algorithm
+    - Segmentation
+  in_paper: true
+- key: rother2004grabcut
+  title: '`GrabCut'': Interactive foreground extraction using iterated graph cuts'
+  authors: Carsten Rother, Vladimir Kolmogorov and Andrew Blake
+  year: 2004
+  venue: ACM Trans. Graph.
+  links:
+    doi: https://doi.org/10.1145/1015706.1015720
+  placements:
+  - - Evaluated Algorithm
+    - Segmentation
+  in_paper: true
+- key: zhao2017pyramid
+  title: Pyramid scene parsing network
+  authors: Hengshuang Zhao, Jianping Shi, Xiaojuan Qi et al.
+  year: 2017
+  venue: Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2017.660
+  placements:
+  - - Evaluated Algorithm
+    - Segmentation
+  in_paper: true
+- key: liu2018path
+  title: Path aggregation network for instance segmentation
+  authors: Shu Liu, Lu Qi, Haifang Qin et al.
+  year: 2018
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2018.00913
+  placements:
+  - - Evaluated Algorithm
+    - Segmentation
+  in_paper: true
+- key: cheng2022masked
+  title: Masked-attention mask transformer for universal image segmentation
+  authors: Bowen Cheng, Ishan Misra, Alexander G Schwing et al.
+  year: 2022
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr52688.2022.00135
+  placements:
+  - - Evaluated Algorithm
+    - Segmentation
+  in_paper: true
+- key: lai2024lisa
+  title: 'LISA: Reasoning Segmentation via Large Language Model'
+  authors: Xin Lai, Zhuotao Tian, Yukang Chen et al.
+  year: 2024
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr52733.2024.00915
+  placements:
+  - - Evaluated Algorithm
+    - Segmentation
+  in_paper: true
+- key: dai2015boxsup
+  title: 'BoxSup: Exploiting bounding boxes to supervise convolutional networks for semantic segmentation'
+  authors: Jifeng Dai, Kaiming He and Jian Sun
+  year: 2015
+  venue: Proc. IEEE Int. Conf. Comput. Vis. (ICCV)
+  links:
+    doi: https://doi.org/10.1109/iccv.2015.191
+  placements:
+  - - Evaluated Algorithm
+    - Segmentation
+  in_paper: true
+- key: xie2020polarmask
+  title: 'PolarMask: Single shot instance segmentation with polar representation'
+  authors: Enze Xie, Peize Sun, Xiaoge Song et al.
+  year: 2020
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr42600.2020.01221
+  placements:
+  - - Evaluated Algorithm
+    - Segmentation
+  in_paper: true
+- key: kirillov2019panoptic2
+  title: Panoptic feature pyramid networks
+  authors: Alexander Kirillov, Ross Girshick, Kaiming He et al.
+  year: 2019
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2019.00656
+  placements:
+  - - Evaluated Algorithm
+    - Segmentation
+  in_paper: true
+- key: li2019attention
+  title: Attention-guided unified network for panoptic segmentation
+  authors: Yanwei Li, Xinze Chen, Zheng Zhu et al.
+  year: 2019
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2019.00719
+  placements:
+  - - Evaluated Algorithm
+    - Segmentation
+  in_paper: true
+- key: huang2026dtptrack
+  title: Drift-Resilient Temporal Priors for Visual Tracking
+  authors: Yuqing Huang, Liting Lin, Weijun Zhuang et al.
+  year: 2026
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    arxiv: https://arxiv.org/abs/2604.02654
+  placements:
+  - - Evaluated Algorithm
+    - Tracking
+  in_paper: true
+- key: liu2026odonet
+  title: 'ODONet: Online Dynamic Offset Network for Visual Object Tracking'
+  authors: Qinghua Liu, Wanli Xue and Shengyong Chen
+  year: 2026
+  venue: Proc. Eur. Conf. Comput. Vis. (ECCV)
+  links:
+    doi: https://doi.org/10.1007/978-3-032-37135-5_1
+  placements:
+  - - Evaluated Algorithm
+    - Tracking
+  in_paper: true
+- key: yang2026samurai
+  title: 'SAMURAI: Motion-Aware Memory for Training-Free Visual Object Tracking With SAM 2'
+  authors: Cheng-Yen Yang, Hsiang-Wei Huang, Wenhao Chai et al.
+  year: 2026
+  venue: IEEE Trans. Image Process.
+  links:
+    doi: https://doi.org/10.1109/tip.2026.3651835
+  placements:
+  - - Evaluated Algorithm
+    - Tracking
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: alansari2026sentry
+  title: 'SENTRY: SAM2-Enhanced Neighbor-Aware and Temporally Reasoned Memory for Visual Tracking'
+  authors: Mohamad Alansari, Yonathan Michael, Hasan AlMarzouqi et al.
+  year: 2026
+  venue: Proc. Eur. Conf. Comput. Vis. (ECCV)
+  links:
+    doi: https://doi.org/10.1007/978-3-032-37520-9_33
+  placements:
+  - - Evaluated Algorithm
+    - Tracking
+  in_paper: true
+- key: bolme2010visual
+  title: Visual object tracking using adaptive correlation filters
+  authors: David S Bolme, J Ross Beveridge, Bruce A Draper et al.
+  year: 2010
+  venue: Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2010.5539960
+  placements:
+  - - Evaluated Algorithm
+    - Tracking
+  in_paper: true
+- key: CSK
+  title: Exploiting the circulant structure of tracking-by-detection with kernels
+  authors: Joao F Henriques, Rui Caseiro, Pedro Martins et al.
+  year: 2012
+  venue: Proc. Eur. Conf. Comput. Vis. (ECCV)
+  links:
+    doi: https://doi.org/10.1007/978-3-642-33765-9_50
+  placements:
+  - - Evaluated Algorithm
+    - Tracking
+  in_paper: true
+- key: danelljan2015convolutional
+  title: Convolutional features for correlation filter based visual tracking
+  authors: Martin Danelljan, Gustav Häger, Fahad Shahbaz Khan et al.
+  year: 2015
+  venue: Proc. IEEE Int. Conf. Comput. Vis. Workshops (ICCVW)
+  links:
+    doi: https://doi.org/10.1109/iccvw.2015.84
+  placements:
+  - - Evaluated Algorithm
+    - Tracking
+  in_paper: true
+- key: ECO
+  title: 'ECO: Efficient convolution operators for tracking'
+  authors: Martin Danelljan, Goutam Bhat, Fahad Shahbaz Khan et al.
+  year: 2017
+  venue: Proc. IEEE Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2017.733
+  placements:
+  - - Evaluated Algorithm
+    - Tracking
+  in_paper: true
+- key: SiamRPN++
+  title: 'SiamRPN++: Evolution of Siamese visual tracking with very deep networks'
+  authors: Bo Li, Wei Wu, Qiang Wang et al.
+  year: 2019
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2019.00441
+  placements:
+  - - Evaluated Algorithm
+    - Tracking
+  in_paper: true
+- key: SiamFC++
+  title: 'SiamFC++: Towards robust and accurate visual tracking with target estimation guidelines'
+  authors: Yinda Xu, Zeyu Wang, Zuoxin Li et al.
+  year: 2020
+  venue: Proc. AAAI Conf. Artif. Intell. (AAAI)
+  links:
+    doi: https://doi.org/10.1609/aaai.v34i07.6944
+  placements:
+  - - Evaluated Algorithm
+    - Tracking
+  in_paper: true
+- key: ATOM
+  title: 'ATOM: Accurate tracking by overlap maximization'
+  authors: Martin Danelljan, Goutam Bhat, Fahad Shahbaz Khan et al.
+  year: 2019
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr.2019.00479
+  placements:
+  - - Evaluated Algorithm
+    - Tracking
+  in_paper: true
+- key: DiMP
+  title: Learning discriminative model prediction for tracking
+  authors: Goutam Bhat, Martin Danelljan, Luc Van Gool et al.
+  year: 2019
+  venue: Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)
+  links:
+    doi: https://doi.org/10.1109/iccv.2019.00628
+  placements:
+  - - Evaluated Algorithm
+    - Tracking
+  in_paper: true
+- key: TLD
+  title: Tracking-learning-detection
+  authors: Zdenek Kalal, Krystian Mikolajczyk and Jiri Matas
+  year: 2012
+  venue: IEEE Trans. Pattern Anal. Mach. Intell.
+  links:
+    doi: https://doi.org/10.1109/tpami.2011.239
+  placements:
+  - - Evaluated Algorithm
+    - Tracking
+  in_paper: true
+- key: SPLT
+  title: 'Skimming-Perusal Tracking: A Framework for Real-Time and Robust Long-Term Tracking'
+  authors: Bin Yan, Haojie Zhao, Dong Wang et al.
+  year: 2019
+  venue: Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)
+  links:
+    doi: https://doi.org/10.1109/iccv.2019.00247
+  placements:
+  - - Evaluated Algorithm
+    - Tracking
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: SiamRCNN
+  title: 'Siam R-CNN: Visual tracking by re-detection'
+  authors: Paul Voigtlaender, Jonathon Luiten, Philip HS Torr et al.
+  year: 2020
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr42600.2020.00661
+  placements:
+  - - Evaluated Algorithm
+    - Tracking
+  - - Outlook
+    - Outlook
+  in_paper: true
+- key: TransT
+  title: Transformer tracking
+  authors: Xin Chen, Bin Yan, Jiawen Zhu et al.
+  year: 2021
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    arxiv: https://arxiv.org/abs/2103.15436
+  placements:
+  - - Evaluated Algorithm
+    - Tracking
+  in_paper: true
+- key: STARK
+  title: Learning spatio-temporal transformer for visual tracking
+  authors: Bin Yan, Houwen Peng, Jianlong Fu et al.
+  year: 2021
+  venue: Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV)
+  links:
+    doi: https://doi.org/10.1109/iccv48922.2021.01028
+  placements:
+  - - Evaluated Algorithm
+    - Tracking
+  in_paper: true
+- key: MixFormer
+  title: 'MixFormer: End-to-End Tracking with Iterative Mixed Attention'
+  authors: Yutao Cui, Cheng Jiang, Limin Wang et al.
+  year: 2022
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr52688.2022.01324
+  placements:
+  - - Evaluated Algorithm
+    - Tracking
+  in_paper: true
+- key: OSTrack
+  title: 'Joint feature learning and relation modeling for tracking: A one-stream framework'
+  authors: Botao Ye, Hong Chang, Bingpeng Ma et al.
+  year: 2022
+  venue: Proc. Eur. Conf. Comput. Vis. (ECCV)
+  links:
+    doi: https://doi.org/10.1007/978-3-031-20047-2_20
+  placements:
+  - - Evaluated Algorithm
+    - Tracking
+  in_paper: true
+- key: li2023blip
+  title: 'BLIP-2: Bootstrapping language-image pre-training with frozen image encoders and large language models'
+  authors: Junnan Li, Dongxu Li, Silvio Savarese et al.
+  year: 2023
+  venue: Proc. Int. Conf. Mach. Learn. (ICML)
+  links:
+    arxiv: https://arxiv.org/abs/2301.12597
+  placements:
+  - - Evaluated Algorithm
+    - Large models
+  in_paper: true
+- key: peng2023kosmos
+  title: Grounding Multimodal Large Language Models to the World
+  authors: Zhiliang Peng, Wenhui Wang, Li Dong et al.
+  year: 2024
+  venue: Proc. Int. Conf. Learn. Represent. (ICLR)
+  links:
+    arxiv: https://arxiv.org/abs/2306.14824
+  placements:
+  - - Evaluated Algorithm
+    - Large models
+  in_paper: true
+- key: comanici2025gemini25
+  title: 'Gemini 2.5: Pushing the Frontier with Advanced Reasoning, Multimodality, Long Context, and Next Generation Agentic
+    Capabilities'
+  authors: Google Gemini Team
+  year: 2025
+  venue: Technical report, arXiv:2507.06261
+  links:
+    arxiv: https://arxiv.org/abs/2507.06261
+  placements:
+  - - Evaluated Algorithm
+    - Large models
+  in_paper: true
+- key: li2025llavaonevision
+  title: 'LLaVA-OneVision: Easy Visual Task Transfer'
+  authors: Bo Li, Yuanhan Zhang, Dong Guo et al.
+  year: 2025
+  venue: Trans. Mach. Learn. Res.
+  links:
+    arxiv: https://arxiv.org/abs/2408.03326
+  placements:
+  - - Evaluated Algorithm
+    - Large models
+  in_paper: true
+- key: bai2025qwen3vl
+  title: Qwen3-VL Technical Report
+  authors: Qwen Team
+  year: 2025
+  venue: Technical report, arXiv:2511.21631
+  links:
+    arxiv: https://arxiv.org/abs/2511.21631
+  placements:
+  - - Evaluated Algorithm
+    - Large models
+  in_paper: true
+- key: yuan2024osprey
+  title: 'Osprey: Pixel understanding with visual instruction tuning'
+  authors: Yuqian Yuan, Wentong Li, Jian Liu et al.
+  year: 2024
+  venue: Proc. IEEE/CVF Conf. Comput. Vis. Pattern Recognit. (CVPR)
+  links:
+    doi: https://doi.org/10.1109/cvpr52733.2024.02664
+  placements:
+  - - Evaluated Algorithm
+    - Large models
+  in_paper: true
+- key: zhang2025llavavideo
+  title: 'LLaVA-Video: Video Instruction Tuning with Synthetic Data'
+  authors: Yuanhan Zhang, Jinming Wu, Wei Li et al.
+  year: 2025
+  venue: Trans. Mach. Learn. Res.
+  links:
+    arxiv: https://arxiv.org/abs/2410.02713
+  placements:
+  - - Evaluated Algorithm
+    - Large models
+  in_paper: true

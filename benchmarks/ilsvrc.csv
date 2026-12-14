@@ -1,0 +1,6 @@
+years,task,annotation,train_images,train_objects,train_classes,val_images,val_objects,val_classes,test_images,test_classes,note,refs
+2010–2013,CLS,image-level label,1.2M,–,1K,50K,–,1K,150K,1K,Ran as a separate task alongside CLS+LOC in 2011–2013,ImageNet-VID
+2011–2017,CLS+LOC,box,1.2M,–,1K,50K,–,1K,100K,1K,Taster task in 2011; plain CLS ran as a separate task in 2011–2013,ImageNet-VID
+2013,DET,box,396K,346K,200,20K,56K,200,40K,200,,ImageNet-VID
+2014–2017,DET,box,457K,479K,200,20K,56K,200,40K,200,"Test size is for 2014; the DET test set grew to 51K images in 2015, was partially refreshed in 2016, and was replaced by a new 5.5K-image set in 2017",ImageNet-VID
+2015–2017,VID,box,3.9K (snippets),–,30,555 (snippets),–,30,937 (snippets),30,Counts are video snippets; 2016–2017 test counts not independently verified,ImageNet-VID

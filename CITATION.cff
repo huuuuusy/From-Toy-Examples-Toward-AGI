@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use these resources, please cite the survey."
+title: "From Toy Examples Toward AGI: Evolving Evaluation and Visual Understanding in Computer Vision — companion resources"
+type: dataset
+authors:
+  - {family-names: Zhao, given-names: Xin}
+  - {family-names: Hu, given-names: Shiyu}
+  - {family-names: Li, given-names: Yin}
+  - {family-names: Wang, given-names: Yipei}
+  - {family-names: Liao, given-names: Shengcai}
+  - {family-names: Han, given-names: Jungong}
+  - {family-names: Yin, given-names: Xu-Cheng}
+  - {family-names: Ling, given-names: Haibin}
+  - {family-names: Wang, given-names: Liang}
+license: CC-BY-4.0
+preferred-citation:
+  type: generic
+  title: "From Toy Examples Toward AGI: Evolving Evaluation and Visual Understanding in Computer Vision"
+  year: 2026
+  url: "https://github.com/huuuuusy/From-Toy-Examples-Toward-AGI"
+  authors:
+    - {family-names: Zhao, given-names: Xin}
+    - {family-names: Hu, given-names: Shiyu}
+    - {family-names: Li, given-names: Yin}
+    - {family-names: Wang, given-names: Yipei}
+    - {family-names: Liao, given-names: Shengcai}
+    - {family-names: Han, given-names: Jungong}
+    - {family-names: Yin, given-names: Xu-Cheng}
+    - {family-names: Ling, given-names: Haibin}
+    - {family-names: Wang, given-names: Liang}

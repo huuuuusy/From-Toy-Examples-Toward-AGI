@@ -1,0 +1,25 @@
+name: Add a paper
+description: Suggest a paper, benchmark, or metric for the list
+labels: [paper]
+body:
+  - type: input
+    id: title
+    attributes: {label: Title}
+    validations: {required: true}
+  - type: input
+    id: link
+    attributes: {label: Link (DOI, arXiv, or proceedings page)}
+    validations: {required: true}
+  - type: input
+    id: code
+    attributes: {label: Code or data link (optional)}
+  - type: dropdown
+    id: component
+    attributes:
+      label: Framework component
+      options: [Visual Capability, Proxy Task, Data Environment, Evaluation System, Evaluated Algorithm]
+  - type: textarea
+    id: why
+    attributes:
+      label: What does it change about evaluation?
+      description: One or two sentences.

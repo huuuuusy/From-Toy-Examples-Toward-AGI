@@ -1,0 +1,22 @@
+Group,Dataset,Task,Year,#Sequence,#Frame,#Challenge,Annotation Freq.,#Class,Characteristic,refs
+Common scenarios,OTB-2013,SOT,2013,51,29K,11,30 Hz,10,General object tracking,OTB2013
+Common scenarios,OTB-100,SOT,2015,100,59K,11,30 Hz,16,Extended OTB dataset,OTB2015
+Common scenarios,YouTube-BB,"VID, SOT",2017,380K,5.6M [a],–,1 Hz,23,Large-scale video dataset,YT-BB
+Common scenarios,TrackingNet,SOT,2018,30K,14.43M,15,1 Hz (30 Hz) [b],27,Semi-automated dense labels,TrackingNet
+Common scenarios,OxUvA,SOT,2018,366,1.55M,6,1 Hz,22,Long-term tracking,OxUvA
+Common scenarios,GOT-10k,SOT,2021,10K,1.5M,6,10 Hz,563,High-diversity object classes,GOT-10k
+Common scenarios,LaSOT,SOT,2021,1.55K,3.87M,14,30 Hz,85,Large-scale object tracking,LaSOT;LaSOT-ext
+Common scenarios,TNL2K,"SOT, VLT",2021,2K,1.24M,17,Every frame,–,Natural-language specification,TNL2k
+Common scenarios,DanceTrack,MOT,2022,100,106K,–,20 Hz,1,"Uniform appearance, diverse motion",sun2022dancetrack
+Common scenarios,VideoCube,SOT,2023,500,7.46M,12,10 Hz (30 Hz) [c],89,High-frequency scene switches,GIT
+Common scenarios,MGIT,"SOT, VLT",2023,150,2.03M,–,10 Hz (30 Hz) [d],–,Multi-granularity semantics,hu2023a
+Common scenarios,VastTrack,"SOT, VLT",2024,50.6K,4.2M,10,Every frame,"2,115",Vast object categories,peng2024vasttrack
+Common scenarios,SA-V,VOS,2025,50.9K,4.2M,–,6 Hz,–,Class-agnostic masklets,ravi2025sam2
+Specialized scenarios,NUS-PRO,SOT,2016,365,135K,12,30 Hz,17,Pedestrians and rigid bodies,NUS-PRO
+Specialized scenarios,UAV123,SOT,2016,123,110K,12,30 Hz,9,UAV-based object tracking,UAV123
+Specialized scenarios,UAV20L,SOT,2016,20,58.7K,12,30 Hz,5,UAV long-term tracking,UAV123
+Specialized scenarios,DTB70,SOT,2017,70,15K,11,30 Hz,15,UAV-based challenges,DTB70
+Specialized scenarios,UAVDT,"VID, SOT, MOT",2020,100,80K,9,30 Hz,3,UAV multi-task dataset,UAVDT
+Specialized scenarios,BDD100K,"DET, SEG, MOT",2020,100K,120M,–,1/video [e],10,Autonomous driving dataset,yu2020bdd100k
+Specialized scenarios,TOTB,SOT,2021,225,86K,12,30 Hz,15,Transparent object tracking,TOTB
+Specialized scenarios,BioDrone,SOT,2024,600,304K,10,30 Hz,2,Flapping-wing drone,BioDrone

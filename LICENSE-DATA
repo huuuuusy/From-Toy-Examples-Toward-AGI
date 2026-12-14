@@ -1,0 +1,10 @@
+Data, text, and original figures in this repository (everything outside scripts/) are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You are free to share and adapt the material for any purpose, provided you give appropriate credit by citing
+the survey (see README.md or CITATION.cff) and indicate if changes were made.
+
+Bibliographic metadata in data/references.bib and data/papers.yaml describes third-party works; the works
+themselves remain under their own copyright. Leaderboard scores are factual results reported in the cited papers.

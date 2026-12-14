@@ -1,0 +1,12 @@
+name: Correction
+description: Report a wrong number, broken link, or misclassified entry
+labels: [correction]
+body:
+  - type: input
+    id: where
+    attributes: {label: File and entry (e.g. leaderboards/data/coco_det.csv, Co-DETR)}
+    validations: {required: true}
+  - type: textarea
+    id: fix
+    attributes: {label: What is wrong and the correct value, with a source}
+    validations: {required: true}
